@@ -1,0 +1,10 @@
+{
+  "run": "C3_off_s1",
+  "seed": 7301,
+  "on": 0,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "b151d281edd5991a726d832d75609d322a8d2f2299acbee805fdb4612a3799ff",
+  "final_sha256": "f119074bf8f632b3ec9d5c677f1424e678db178b007bece85c2b23a03bf4ffbc",
+  "test_used_for_selection": false
+}

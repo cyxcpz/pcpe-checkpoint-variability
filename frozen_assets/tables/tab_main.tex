@@ -1,0 +1,30 @@
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{Success rate $S$ (\%)} & \multicolumn{4}{c}{P95 ADD(-S) error (mm)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Condition & ON & OFF & ON$-$OFF [Welch CI] & $p_{\mathrm{Holm}}$ & ON & OFF & ON$-$OFF [Welch CI] & $p_{\mathrm{Holm}}$\\
+\midrule
+Clean & \V{clean.s.on} & \V{clean.s.off} & \V{clean.s.d} [\V{clean.s.wlo}, \V{clean.s.whi}] & \V{clean.s.ph} & \V{clean.p.on} & \V{clean.p.off} & \V{clean.p.d} [\V{clean.p.wlo}, \V{clean.p.whi}] & \V{clean.p.ph}\\
+Gauss 16 mm & \V{gauss16.s.on} & \V{gauss16.s.off} & \V{gauss16.s.d} [\V{gauss16.s.wlo}, \V{gauss16.s.whi}] & \V{gauss16.s.ph} & \V{gauss16.p.on} & \V{gauss16.p.off} & \V{gauss16.p.d} [\V{gauss16.p.wlo}, \V{gauss16.p.whi}] & \V{gauss16.p.ph}\\
+\midrule
+PhoXi LN & \V{het_phoxi.s.on} & \V{het_phoxi.s.off} & \V{het_phoxi.s.d} [\V{het_phoxi.s.wlo}, \V{het_phoxi.s.whi}] & \V{het_phoxi.s.ph} & \V{het_phoxi.p.on} & \V{het_phoxi.p.off} & \V{het_phoxi.p.d} [\V{het_phoxi.p.wlo}, \V{het_phoxi.p.whi}] & \V{het_phoxi.p.ph}\\
+PhoXi G-RMS & \V{gaussrms_phoxi.s.on} & \V{gaussrms_phoxi.s.off} & \V{gaussrms_phoxi.s.d} [\V{gaussrms_phoxi.s.wlo}, \V{gaussrms_phoxi.s.whi}] & \V{gaussrms_phoxi.s.ph} & \V{gaussrms_phoxi.p.on} & \V{gaussrms_phoxi.p.off} & \V{gaussrms_phoxi.p.d} [\V{gaussrms_phoxi.p.wlo}, \V{gaussrms_phoxi.p.whi}] & \V{gaussrms_phoxi.p.ph}\\
+PhoXi LN-cap & \V{clip_phoxi.s.on} & \V{clip_phoxi.s.off} & \V{clip_phoxi.s.d} [\V{clip_phoxi.s.wlo}, \V{clip_phoxi.s.whi}] & \V{clip_phoxi.s.ph} & \V{clip_phoxi.p.on} & \V{clip_phoxi.p.off} & \V{clip_phoxi.p.d} [\V{clip_phoxi.p.wlo}, \V{clip_phoxi.p.whi}] & \V{clip_phoxi.p.ph}\\
+PhoXi G-capRMS & \V{gaussclip_phoxi.s.on} & \V{gaussclip_phoxi.s.off} & \V{gaussclip_phoxi.s.d} [\V{gaussclip_phoxi.s.wlo}, \V{gaussclip_phoxi.s.whi}] & \V{gaussclip_phoxi.s.ph} & \V{gaussclip_phoxi.p.on} & \V{gaussclip_phoxi.p.off} & \V{gaussclip_phoxi.p.d} [\V{gaussclip_phoxi.p.wlo}, \V{gaussclip_phoxi.p.whi}] & \V{gaussclip_phoxi.p.ph}\\
+PhoXi LN-floor & \V{floor_phoxi.s.on} & \V{floor_phoxi.s.off} & \V{floor_phoxi.s.d} [\V{floor_phoxi.s.wlo}, \V{floor_phoxi.s.whi}] & \V{floor_phoxi.s.ph} & \V{floor_phoxi.p.on} & \V{floor_phoxi.p.off} & \V{floor_phoxi.p.d} [\V{floor_phoxi.p.wlo}, \V{floor_phoxi.p.whi}] & \V{floor_phoxi.p.ph}\\
+PhoXi LN-dup & \V{repeatnoise_phoxi.s.on} & \V{repeatnoise_phoxi.s.off} & \V{repeatnoise_phoxi.s.d} [\V{repeatnoise_phoxi.s.wlo}, \V{repeatnoise_phoxi.s.whi}] & \V{repeatnoise_phoxi.s.ph} & \V{repeatnoise_phoxi.p.on} & \V{repeatnoise_phoxi.p.off} & \V{repeatnoise_phoxi.p.d} [\V{repeatnoise_phoxi.p.wlo}, \V{repeatnoise_phoxi.p.whi}] & \V{repeatnoise_phoxi.p.ph}\\
+\midrule
+ZED 2 LN & \V{het_zed2.s.on} & \V{het_zed2.s.off} & \V{het_zed2.s.d} [\V{het_zed2.s.wlo}, \V{het_zed2.s.whi}] & \V{het_zed2.s.ph} & \V{het_zed2.p.on} & \V{het_zed2.p.off} & \V{het_zed2.p.d} [\V{het_zed2.p.wlo}, \V{het_zed2.p.whi}] & \V{het_zed2.p.ph}\\
+ZED 2 G-RMS & \V{gaussrms_zed2.s.on} & \V{gaussrms_zed2.s.off} & \V{gaussrms_zed2.s.d} [\V{gaussrms_zed2.s.wlo}, \V{gaussrms_zed2.s.whi}] & \V{gaussrms_zed2.s.ph} & \V{gaussrms_zed2.p.on} & \V{gaussrms_zed2.p.off} & \V{gaussrms_zed2.p.d} [\V{gaussrms_zed2.p.wlo}, \V{gaussrms_zed2.p.whi}] & \V{gaussrms_zed2.p.ph}\\
+ZED 2 LN-cap & \V{clip_zed2.s.on} & \V{clip_zed2.s.off} & \V{clip_zed2.s.d} [\V{clip_zed2.s.wlo}, \V{clip_zed2.s.whi}] & \V{clip_zed2.s.ph} & \V{clip_zed2.p.on} & \V{clip_zed2.p.off} & \V{clip_zed2.p.d} [\V{clip_zed2.p.wlo}, \V{clip_zed2.p.whi}] & \V{clip_zed2.p.ph}\\
+ZED 2 G-capRMS & \V{gaussclip_zed2.s.on} & \V{gaussclip_zed2.s.off} & \V{gaussclip_zed2.s.d} [\V{gaussclip_zed2.s.wlo}, \V{gaussclip_zed2.s.whi}] & \V{gaussclip_zed2.s.ph} & \V{gaussclip_zed2.p.on} & \V{gaussclip_zed2.p.off} & \V{gaussclip_zed2.p.d} [\V{gaussclip_zed2.p.wlo}, \V{gaussclip_zed2.p.whi}] & \V{gaussclip_zed2.p.ph}\\
+ZED 2 LN-floor & \V{floor_zed2.s.on} & \V{floor_zed2.s.off} & \V{floor_zed2.s.d} [\V{floor_zed2.s.wlo}, \V{floor_zed2.s.whi}] & \V{floor_zed2.s.ph} & \V{floor_zed2.p.on} & \V{floor_zed2.p.off} & \V{floor_zed2.p.d} [\V{floor_zed2.p.wlo}, \V{floor_zed2.p.whi}] & \V{floor_zed2.p.ph}\\
+\midrule
+Kinect LN & \V{het_kinect.s.on} & \V{het_kinect.s.off} & \V{het_kinect.s.d} [\V{het_kinect.s.wlo}, \V{het_kinect.s.whi}] & \V{het_kinect.s.ph} & \V{het_kinect.p.on} & \V{het_kinect.p.off} & \V{het_kinect.p.d} [\V{het_kinect.p.wlo}, \V{het_kinect.p.whi}] & \V{het_kinect.p.ph}\\
+Kinect G-RMS & \V{gaussrms_kinect.s.on} & \V{gaussrms_kinect.s.off} & \V{gaussrms_kinect.s.d} [\V{gaussrms_kinect.s.wlo}, \V{gaussrms_kinect.s.whi}] & \V{gaussrms_kinect.s.ph} & \V{gaussrms_kinect.p.on} & \V{gaussrms_kinect.p.off} & \V{gaussrms_kinect.p.d} [\V{gaussrms_kinect.p.wlo}, \V{gaussrms_kinect.p.whi}] & \V{gaussrms_kinect.p.ph}\\
+Kinect LN-cap & \V{clip_kinect.s.on} & \V{clip_kinect.s.off} & \V{clip_kinect.s.d} [\V{clip_kinect.s.wlo}, \V{clip_kinect.s.whi}] & \V{clip_kinect.s.ph} & \V{clip_kinect.p.on} & \V{clip_kinect.p.off} & \V{clip_kinect.p.d} [\V{clip_kinect.p.wlo}, \V{clip_kinect.p.whi}] & \V{clip_kinect.p.ph}\\
+Kinect G-capRMS & \V{gaussclip_kinect.s.on} & \V{gaussclip_kinect.s.off} & \V{gaussclip_kinect.s.d} [\V{gaussclip_kinect.s.wlo}, \V{gaussclip_kinect.s.whi}] & \V{gaussclip_kinect.s.ph} & \V{gaussclip_kinect.p.on} & \V{gaussclip_kinect.p.off} & \V{gaussclip_kinect.p.d} [\V{gaussclip_kinect.p.wlo}, \V{gaussclip_kinect.p.whi}] & \V{gaussclip_kinect.p.ph}\\
+Kinect LN-floor & \V{floor_kinect.s.on} & \V{floor_kinect.s.off} & \V{floor_kinect.s.d} [\V{floor_kinect.s.wlo}, \V{floor_kinect.s.whi}] & \V{floor_kinect.s.ph} & \V{floor_kinect.p.on} & \V{floor_kinect.p.off} & \V{floor_kinect.p.d} [\V{floor_kinect.p.wlo}, \V{floor_kinect.p.whi}] & \V{floor_kinect.p.ph}\\
+Kinect LN-dup & \V{repeatnoise_kinect.s.on} & \V{repeatnoise_kinect.s.off} & \V{repeatnoise_kinect.s.d} [\V{repeatnoise_kinect.s.wlo}, \V{repeatnoise_kinect.s.whi}] & \V{repeatnoise_kinect.s.ph} & \V{repeatnoise_kinect.p.on} & \V{repeatnoise_kinect.p.off} & \V{repeatnoise_kinect.p.d} [\V{repeatnoise_kinect.p.wlo}, \V{repeatnoise_kinect.p.whi}] & \V{repeatnoise_kinect.p.ph}\\
+\bottomrule
+\end{tabular}

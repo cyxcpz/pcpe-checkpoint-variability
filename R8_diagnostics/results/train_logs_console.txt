@@ -1,0 +1,109 @@
+n weak 15 strong 30
+C3    C3_on_s1     clean= 94.92      best_ep= 95 tr5=56.1 tr20=13.8 trF=4.59 oscL=0.043 valF=11.43 gap=6.86 v25=77.9 v50=90.8 vfin=89.6
+C3    C3_on_s2     clean= 78.06 WEAK best_ep=120 tr5=53.5 tr20=20.9 trF=13.19 oscL=0.049 valF=16.70 gap=3.52 v25=58.8 v50=67.5 vfin=75.4
+C3    C3_on_s3     clean= 77.58 WEAK best_ep=120 tr5=55.2 tr20=20.0 trF=13.20 oscL=0.053 valF=15.83 gap=2.68 v25=62.5 v50=70.0 vfin=75.4
+C3    C3_on_s4     clean= 96.14      best_ep= 95 tr5=61.9 tr20=16.0 trF=5.01 oscL=0.038 valF=10.24 gap=5.25 v25=70.6 v50=87.7 vfin=92.4
+C3    C3_on_s5     clean= 94.49      best_ep=105 tr5=57.9 tr20=16.1 trF=4.71 oscL=0.040 valF=12.29 gap=7.61 v25=75.1 v50=86.3 vfin=88.8
+C3    C3_off_s1    clean= 92.03      best_ep= 95 tr5=64.8 tr20=21.0 trF=7.21 oscL=0.072 valF=13.48 gap=6.38 v25=63.6 v50=78.2 vfin=82.9
+C3    C3_off_s2    clean= 91.64      best_ep= 95 tr5=63.8 tr20=20.1 trF=6.70 oscL=0.067 valF=13.51 gap=6.85 v25=58.3 v50=80.4 vfin=81.8
+C3    C3_off_s3    clean= 89.02      best_ep=120 tr5=62.3 tr20=30.4 trF=7.95 oscL=0.077 valF=14.24 gap=6.35 v25=31.4 v50=70.0 vfin=82.1
+C3    C3_off_s4    clean= 88.82      best_ep= 85 tr5=60.3 tr20=25.4 trF=7.45 oscL=0.067 valF=15.85 gap=8.47 v25=33.9 v50=68.9 vfin=80.1
+C3    C3_off_s5    clean= 65.08 WEAK best_ep=120 tr5=60.4 tr20=31.7 trF=15.89 oscL=0.122 valF=19.78 gap=3.99 v25=21.8 v50=41.5 vfin=58.3
+H7    H7_on_s1     clean= 95.34      best_ep=115 tr5=55.1 tr20=13.8 trF=4.68 oscL=0.034 valF=11.45 gap=6.86 v25=75.6 v50=89.4 vfin=90.5
+H7    H7_on_s2     clean= 76.57 WEAK best_ep=120 tr5=57.2 tr20=20.8 trF=13.17 oscL=0.043 valF=17.88 gap=4.75 v25=52.1 v50=67.2 vfin=72.0
+H7    H7_on_s3     clean= 77.18 WEAK best_ep=120 tr5=56.8 tr20=22.1 trF=13.12 oscL=0.050 valF=17.15 gap=4.08 v25=51.0 v50=69.2 vfin=73.9
+H7    H7_on_s4     clean= 94.09      best_ep=115 tr5=60.4 tr20=19.9 trF=5.17 oscL=0.036 valF=11.18 gap=6.05 v25=69.7 v50=84.6 vfin=91.0
+H7    H7_on_s5     clean= 95.13      best_ep=110 tr5=58.4 tr20=15.5 trF=4.63 oscL=0.049 valF=11.03 gap=6.46 v25=78.2 v50=87.1 vfin=90.8
+H7    H7_off_s1    clean= 90.75      best_ep=115 tr5=64.0 tr20=22.3 trF=7.13 oscL=0.054 valF=14.21 gap=7.05 v25=52.7 v50=69.2 vfin=83.2
+H7    H7_off_s2    clean= 90.32      best_ep= 80 tr5=64.2 tr20=21.9 trF=7.47 oscL=0.059 valF=14.55 gap=7.19 v25=65.8 v50=82.6 vfin=82.1
+H7    H7_off_s3    clean= 87.90      best_ep=110 tr5=64.1 tr20=34.8 trF=8.49 oscL=0.094 valF=15.25 gap=6.85 v25=34.2 v50=67.8 vfin=81.0
+H7    H7_off_s4    clean= 87.64      best_ep= 70 tr5=61.2 tr20=25.8 trF=7.28 oscL=0.063 valF=15.43 gap=8.23 v25=36.1 v50=73.9 vfin=79.0
+H7    H7_off_s5    clean= 88.59      best_ep= 90 tr5=63.7 tr20=20.9 trF=7.02 oscL=0.059 valF=15.01 gap=8.06 v25=55.5 v50=74.8 vfin=80.1
+H7    H7_lb_s1     clean= 95.79      best_ep=110 tr5=58.0 tr20=14.1 trF=4.48 oscL=0.034 valF=10.50 gap=6.06 v25=78.4 v50=89.4 vfin=91.3
+H7    H7_lb_s2     clean= 89.87      best_ep=105 tr5=60.1 tr20=32.2 trF=5.43 oscL=0.039 valF=14.48 gap=9.07 v25=49.6 v50=79.8 vfin=84.6
+H7    H7_lb_s3     clean= 79.00 WEAK best_ep=120 tr5=57.9 tr20=21.4 trF=13.28 oscL=0.072 valF=16.03 gap=2.73 v25=52.1 v50=69.7 vfin=77.3
+H7    H7_lb_s4     clean= 76.16 WEAK best_ep= 80 tr5=54.3 tr20=20.4 trF=13.06 oscL=0.057 valF=17.19 gap=4.18 v25=55.2 v50=64.4 vfin=72.3
+H7    H7_lb_s5     clean= 95.22      best_ep=110 tr5=57.2 tr20=14.9 trF=5.32 oscL=0.044 valF=11.62 gap=6.32 v25=70.9 v50=88.8 vfin=89.4
+H7    H7_rr_s1     clean= 94.09      best_ep=110 tr5=55.0 tr20=19.4 trF=4.94 oscL=0.043 valF=12.79 gap=7.91 v25=58.0 v50=72.3 vfin=88.2
+H7    H7_rr_s2     clean= 78.01 WEAK best_ep=110 tr5=55.9 tr20=21.3 trF=13.03 oscL=0.047 valF=16.70 gap=3.69 v25=51.3 v50=69.2 vfin=74.8
+H7    H7_rr_s3     clean= 86.89      best_ep=120 tr5=54.2 tr20=18.9 trF=11.76 oscL=0.137 valF=15.25 gap=4.17 v25=58.5 v50=70.9 vfin=80.7
+H7    H7_rr_s4     clean= 93.94      best_ep= 90 tr5=59.7 tr20=22.6 trF=4.86 oscL=0.031 valF=11.49 gap=6.67 v25=67.2 v50=85.7 vfin=89.1
+H7    H7_rr_s5     clean= 95.58      best_ep=115 tr5=59.8 tr20=16.4 trF=4.63 oscL=0.045 valF=11.40 gap=6.81 v25=74.8 v50=86.8 vfin=89.6
+H9co  H9_co_s1     clean= 91.29      best_ep=115 tr5=64.3 tr20=25.5 trF=5.34 oscL=0.041 valF=12.37 gap=7.06 v25=52.1 v50=82.6 vfin=89.1
+H9co  H9_co_s2     clean= 71.71 WEAK best_ep=120 tr5=60.1 tr20=28.7 trF=13.86 oscL=0.060 valF=19.94 gap=6.07 v25=34.5 v50=49.6 vfin=66.1
+H9co  H9_co_s3     clean= 88.02      best_ep=115 tr5=60.7 tr20=24.1 trF=10.33 oscL=0.201 valF=14.59 gap=4.09 v25=44.5 v50=63.9 vfin=80.4
+H9co  H9_co_s4     clean= 94.43      best_ep=110 tr5=65.4 tr20=19.4 trF=5.59 oscL=0.058 valF=12.05 gap=6.51 v25=67.5 v50=84.9 vfin=89.1
+H9co  H9_co_s5     clean= 73.08 WEAK best_ep=120 tr5=60.5 tr20=24.6 trF=13.49 oscL=0.070 valF=18.79 gap=5.35 v25=40.1 v50=54.1 vfin=69.2
+H10   H10_on_s1    clean= 95.37      best_ep=115 tr5=57.9 tr20=13.9 trF=4.80 oscL=0.041 valF=10.67 gap=5.91 v25=78.4 v50=88.5 vfin=91.0
+H10   H10_on_s2    clean= 75.68 WEAK best_ep=120 tr5=56.6 tr20=25.6 trF=13.58 oscL=0.075 valF=17.61 gap=4.09 v25=48.2 v50=65.0 vfin=72.3
+H10   H10_on_s3    clean= 90.71      best_ep=115 tr5=57.9 tr20=24.7 trF=5.91 oscL=0.053 valF=14.11 gap=8.25 v25=55.5 v50=78.4 vfin=84.3
+H10   H10_on_s4    clean= 87.76      best_ep=115 tr5=57.1 tr20=23.9 trF=10.31 oscL=0.187 valF=15.65 gap=5.97 v25=48.5 v50=62.5 vfin=81.5
+H10   H10_on_s5    clean= 94.76      best_ep=110 tr5=58.1 tr20=16.2 trF=5.40 oscL=0.047 valF=11.87 gap=6.48 v25=75.9 v50=87.1 vfin=89.6
+H10   H10_off_s1   clean= 56.39 WEAK best_ep=115 tr5=60.6 tr20=37.8 trF=16.50 oscL=0.153 valF=24.31 gap=7.91 v25=19.9 v50=35.9 vfin=49.9
+H10   H10_off_s2   clean= 62.51 WEAK best_ep=120 tr5=60.3 tr20=33.2 trF=15.10 oscL=0.096 valF=21.29 gap=6.22 v25=27.2 v50=47.1 vfin=56.0
+H10   H10_off_s3   clean= 61.06 WEAK best_ep=115 tr5=60.7 tr20=37.6 trF=15.23 oscL=0.084 valF=21.67 gap=6.54 v25=21.3 v50=35.0 vfin=54.6
+H10   H10_off_s4   clean= 83.15 WEAK best_ep=120 tr5=61.6 tr20=33.7 trF=8.03 oscL=0.077 valF=18.44 gap=10.47 v25=37.8 v50=59.1 vfin=72.0
+H10   H10_off_s5   clean= 89.99      best_ep=105 tr5=60.1 tr20=19.0 trF=6.59 oscL=0.068 valF=14.77 gap=8.27 v25=62.2 v50=73.4 vfin=80.4
+('tr5', np.float64(57.861), np.float64(60.117), np.float64(0.0809))
+('tr10', np.float64(40.155), np.float64(42.201), np.float64(0.7819))
+('tr20', np.float64(24.589), np.float64(20.028), np.float64(0.0058))
+('tr40', np.float64(16.692), np.float64(11.996), np.float64(0.0))
+('tr_final', np.float64(13.279), np.float64(5.513), np.float64(0.0))
+('tr_osc_early', np.float64(0.852), np.float64(0.827), np.float64(0.952))
+('tr_osc_late', np.float64(0.07), np.float64(0.051), np.float64(0.0351))
+('tr_nonmono_late', np.float64(0.35), np.float64(0.3), np.float64(0.0022))
+('val_final_mm', np.float64(17.885), np.float64(13.137), np.float64(0.0))
+('gen_gap', np.float64(4.177), np.float64(6.83), np.float64(0.0009))
+('val_range4', np.float64(2.079), np.float64(2.046), np.float64(0.9904))
+('val_succ_at_25', np.float64(48.179), np.float64(62.885), np.float64(0.0007))
+('val_succ_at_50', np.float64(64.426), np.float64(81.513), np.float64(0.0))
+('best_epoch', np.float64(120.0), np.float64(110.0), np.float64(0.0001))
+spearman clean vs tr_final SignificanceResult(statistic=np.float64(-0.9567852437417654), pvalue=np.float64(1.0845433888496727e-24))
+spearman clean vs tr_osc_late SignificanceResult(statistic=np.float64(-0.6513833992094861), pvalue=np.float64(1.261225277354869e-06))
+spearman clean vs gen_gap SignificanceResult(statistic=np.float64(0.3006587615283267), pvalue=np.float64(0.04476846380293182))
+spearman clean vs tr20 SignificanceResult(statistic=np.float64(-0.7254281949934123), pvalue=np.float64(1.730467771696908e-08))
+spearman clean vs val_succ_at_25 SignificanceResult(statistic=np.float64(0.826250263226215), pvalue=np.float64(2.7739874077510116e-12))
+object deficit (median strong - median weak, pp):
+1  15.2 70.3 85.5
+2  1.2 94.5 95.7
+4  38.3 53.4 91.7
+5  10.3 81.1 91.4
+6  18.8 74.2 93.0
+8  12.8 75.5 88.3
+9  16.7 67.9 84.6
+10 sym 0.2 99.7 99.9
+11 sym 0.2 99.8 100.0
+12  52.1 38.3 90.5
+13  6.0 89.3 95.3
+14  29.7 66.0 95.7
+15  16.2 77.1 93.3
+4  38.3 53.4 91.7
+5  10.3 81.1 91.4
+6  18.8 74.2 93.0
+8  12.8 75.5 88.3
+9  16.7 67.9 84.6
+10 sym 0.2 99.7 99.9
+11 sym 0.2 99.8 100.0
+12  52.1 38.3 90.5
+13  6.0 89.3 95.3
+14  29.7 66.0 95.7
+15  16.2 77.1 93.3
+Spearman deficit vs diameter (11 non-sym objects): SignificanceResult(statistic=np.float64(-0.3545454545454546), pvalue=np.float64(0.2846927409558867))
+weak median #objects <80%: 8.0 sym objs min: 98.30985915492958
+strong median #objects <80%: 0.0 sym objs min: 96.52509652509652
+epoch 2 median train mm weak/strong 69.98 72.88
+epoch 4 median train mm weak/strong 58.83 60.96
+epoch 6 median train mm weak/strong 56.79 57.54
+epoch 9 median train mm weak/strong 42.76 46.5
+epoch 11 median train mm weak/strong 37.8 36.29
+epoch 13 median train mm weak/strong 32.83 30.3
+epoch 16 median train mm weak/strong 28.17 24.46
+epoch 21 median train mm weak/strong 23.62 19.28
+epoch 31 median train mm weak/strong 19.73 14.26
+epoch 61 median train mm weak/strong 14.84 8.49
+epoch 120 median train mm weak/strong 13.29 5.48
+first epoch weak-strong >2mm: 12
+weak final train range 8.025493260477864 16.495688416430237 strong 4.480100757912927 11.7572411586263
+weak gap range 2.682700084367415 10.472263589000661 strong 6.830316483365873
+weak count by cohort: {'C3': 3, 'H7': 5, 'H9co': 2, 'H10': 5} of {'C3': 10, 'H7': 20, 'H9co': 5, 'H10': 10}
+weak by variant: {'on': (5, 15), 'off': (5, 15), 'lb': (2, 5), 'rr': (1, 5), 'co': (2, 5)}

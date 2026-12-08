@@ -1,0 +1,66 @@
+{
+  "epoch": 109,
+  "validation": {
+    "n": 357,
+    "mean_mm": 11.37109858527333,
+    "median_mm": 8.995508378777508,
+    "p95_mm": 26.01271258490475,
+    "success_pct": 90.47619047619048,
+    "per_object": {
+      "1": {
+        "n": 28,
+        "success_pct": 67.85714285714286
+      },
+      "2": {
+        "n": 27,
+        "success_pct": 96.29629629629629
+      },
+      "4": {
+        "n": 27,
+        "success_pct": 85.18518518518519
+      },
+      "5": {
+        "n": 27,
+        "success_pct": 88.88888888888889
+      },
+      "6": {
+        "n": 27,
+        "success_pct": 100.0
+      },
+      "8": {
+        "n": 27,
+        "success_pct": 81.48148148148148
+      },
+      "9": {
+        "n": 28,
+        "success_pct": 82.14285714285714
+      },
+      "10": {
+        "n": 28,
+        "success_pct": 100.0
+      },
+      "11": {
+        "n": 28,
+        "success_pct": 100.0
+      },
+      "12": {
+        "n": 28,
+        "success_pct": 82.14285714285714
+      },
+      "13": {
+        "n": 26,
+        "success_pct": 100.0
+      },
+      "14": {
+        "n": 28,
+        "success_pct": 96.42857142857143
+      },
+      "15": {
+        "n": 28,
+        "success_pct": 96.42857142857143
+      }
+    }
+  },
+  "selection": "minimum validation mean ADD(-S), never test",
+  "checkpoint_sha256": "db0797d3dabecdaf3eba6ba54432d857fad757eaf48d4e640c2c4ed99be7a39c"
+}

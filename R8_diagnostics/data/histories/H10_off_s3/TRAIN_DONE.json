@@ -1,0 +1,10 @@
+{
+  "run": "H10_off_s3",
+  "seed": 17303,
+  "on": 0,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "f176dc4fee60bec2e4874fba505e62d97888a4625413c54b8d19d6e0719d516e",
+  "final_sha256": "83069994140d09330366fbca1bb67922443474040024c5f2caf06463d6a4ed5d",
+  "test_used_for_selection": false
+}

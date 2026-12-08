@@ -1,0 +1,20 @@
+{
+ "run": "F_off_s1",
+ "on": 0,
+ "sigma_mm": 35.86133333333333,
+ "seed": 903,
+ "frames": 13407,
+ "complete_test": true,
+ "checkpoint_sha256": "19eb4f849292a15af8296de352cfb18d9617e65afb4db0f62ab51b1f77f007c2",
+ "elapsed_s": 1397.1,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+ "success_pct": {
+  "RnTn": 79.24964141845703,
+  "RcTn": 79.20489501953125,
+  "RnTc": 87.834716796875,
+  "RcTc": 87.74520874023438,
+  "kRcTn": 78.6007308959961,
+  "kRnTc": 87.86454772949219
+ }
+}

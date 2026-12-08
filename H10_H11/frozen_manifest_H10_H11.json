@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-11-25T09:19:55.800372+00:00",
+  "sha256": {
+    "scripts/run_eval.py": "6f323ab56172dc930283352fad3d176814924d24391bd11dbaf5913f250e4195",
+    "scripts/mech_eval_h8.py": "08c8bc4ef40f975e8c4563c40b3b6a8caeccfe0ffefbce868f2cd122815d0084",
+    "scripts/train_head.py": "a55744c83581e7161f74a3e65202c3d5b8c47becdf9b5afce6522196c7a4fa89",
+    "scripts/run_train.py": "730dfdf778537d6e0e668cf092f332969448add53f2e82f907c9d64014e8347b",
+    "scripts/core.py": "3610bf366886371a8ce2088430c2ada7fbf652e2f6ac614945c9f34e55f76503",
+    "scripts/run_head.py": "2b7aa0b08376b6b615f2c5157abe77cefbe8008cc1e9dcf07aaf44812b5d3be3",
+    "scripts/evaluate.py": "84db12eefc019fb04f200241ccaab2ddc6d6ddf2f0195269dca0f57a7fc7d501",
+    "scripts/variant.py": "be0672f01468dcf9d5c6a4a9ed7a67ff63d1014337ea6d39e7bf55c111a6dd47",
+    "scripts/train.py": "d99669916a16334e193e31adbcd59e025bff1e0ed5e9bdf098ee23e5f431a9ea",
+    "code/lib/network.py": "cd9e9ad37da44020b84b7fcefff692f9182878652d0db57d8f288273cdaa6af4",
+    "code/lib/transformations.py": "974a1fa865fc6aa14dc06a81d74ddd61c997cd8c79680ae1ac231d2a5dad4ef4",
+    "code/lib/loss.py": "bb7a10a9cf5951f07a6e66b67b22ded929ac83bcfcac5c7ae99bd8dcb42170c6",
+    "code/lib/extractors.py": "bd319feae38fa310b1a6d0f7faadc5306a89134106ba902492debb1737caa691",
+    "code/lib/utils.py": "fefcc3b80f5e5ecde9e6f17ef13d61ce8074939a810e455e6809781cc46133be",
+    "code/lib/pspnet.py": "db12780afaca5f1fcd887c2c5ce3f15b386e4ea0e7df5e9ad9653e051e9b6f94",
+    "code/lib/loss_refiner.py": "4f89793ff3b0fe79b35b428904076535a0c77e60b3b2cfebfb34c3af0601feae",
+    "code/lib/fusion/_init_.py": "daa5e095cb644af15198a6652c94d9fe9d1bb821ac23c8e36db7281b56c26fb9",
+    "code/lib/fusion/gcte_lite.py": "66a1415e0ae0aa6eaaeffaf44755adae222cc82e2a6795eb3e61f21a6effc8aa",
+    "code/lib/fusion/te_fusion.py": "4b22104d490a3ab4b8644a7fe810105abbd2d099709f7a829152af3c7ddeb00b",
+    "code/lib/fusion/test_tefusion.py": "699caf46b7f59e82c040303cf922cea4108d791d5d9082bea4bb9f5bb9a67e71",
+    "code/lib/fusion/__init__.py": "daa5e095cb644af15198a6652c94d9fe9d1bb821ac23c8e36db7281b56c26fb9",
+    "code/lib/knn/fallback.py": "b9994791f03e8229331bf5d1d266f9a68d65f2a7d1ab1249a53027f4bbc5224a",
+    "code/lib/knn/build_ffi.py": "62db1f5169866de9e01f01dc820e6f0d4a250b6a4622e41492cbc2fdd3548e10",
+    "code/lib/knn/__init__.py": "7dd644de62de7488b1821a5b264e8c325864cccd019c103bc9711df300950b51",
+    "code/lib/knn/knn_pytorch/__init__.py": "ce46e47a179aef192dda8c1eba01f5ac1aa4c8715bbfceaf0b62b6a265966781",
+    "PROTOCOL.txt": "0899a6625ba4c2034646c6638984b1bfca780b7cd0ae5747c6af63131779b93e",
+    "runner.py": "74f4e2971944f8d4c67f91f35a3474a9dbf62a5cc3350ac19097cef264dd7e73",
+    "analyze.py": "41368fded58fb4cdac5f6f652cc7a167d777ad25025ffd017d9842ed393c6e45",
+    "split.json": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd"
+  },
+  "smoke": {
+    "head_frozen_tensors_unchanged": true,
+    "off_train_completed": true
+  }
+}

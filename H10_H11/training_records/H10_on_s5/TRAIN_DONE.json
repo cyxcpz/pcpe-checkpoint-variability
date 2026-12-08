@@ -1,0 +1,10 @@
+{
+  "run": "H10_on_s5",
+  "seed": 16305,
+  "on": 1,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "242f4ed7edeae228f140b81b18f684b8cf0f841c7b7a3af547bc05fca46cf101",
+  "final_sha256": "0e76067f5a3b0c98621852b6801a3dc14ede097a20978d20c6dab56ff5d10d3e",
+  "test_used_for_selection": false
+}

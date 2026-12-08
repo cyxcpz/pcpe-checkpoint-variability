@@ -1,0 +1,52 @@
+{
+  "code/lib/loss.py": {
+    "expected": "bb7a10a9cf5951f07a6e66b67b22ded929ac83bcfcac5c7ae99bd8dcb42170c6",
+    "actual": "bb7a10a9cf5951f07a6e66b67b22ded929ac83bcfcac5c7ae99bd8dcb42170c6",
+    "match": true
+  },
+  "code/lib/network.py": {
+    "expected": "cd9e9ad37da44020b84b7fcefff692f9182878652d0db57d8f288273cdaa6af4",
+    "actual": "cd9e9ad37da44020b84b7fcefff692f9182878652d0db57d8f288273cdaa6af4",
+    "match": true
+  },
+  "code/lib/pspnet.py": {
+    "expected": "db12780afaca5f1fcd887c2c5ce3f15b386e4ea0e7df5e9ad9653e051e9b6f94",
+    "actual": "db12780afaca5f1fcd887c2c5ce3f15b386e4ea0e7df5e9ad9653e051e9b6f94",
+    "match": true
+  },
+  "scripts/analyze.py": {
+    "expected": "0cb9c716ba9ec76d65b62c895316f3ebcee2a9152329898995698e0e873ce949",
+    "actual": "0cb9c716ba9ec76d65b62c895316f3ebcee2a9152329898995698e0e873ce949",
+    "match": true
+  },
+  "scripts/core.py": {
+    "expected": "3610bf366886371a8ce2088430c2ada7fbf652e2f6ac614945c9f34e55f76503",
+    "actual": "3610bf366886371a8ce2088430c2ada7fbf652e2f6ac614945c9f34e55f76503",
+    "match": true
+  },
+  "scripts/dataset.py": {
+    "expected": "6025a4eac76246b11a1187a6f49f79770bd3318c04c0bee4e06cb60c6b068a88",
+    "actual": "6025a4eac76246b11a1187a6f49f79770bd3318c04c0bee4e06cb60c6b068a88",
+    "match": true
+  },
+  "scripts/eval_linemod.py": {
+    "expected": "cc8bb13bf07568837694050cd611dd6be20da83f35e2e7a4ae8bd5eab66dfa72",
+    "actual": "cc8bb13bf07568837694050cd611dd6be20da83f35e2e7a4ae8bd5eab66dfa72",
+    "match": true
+  },
+  "scripts/evaluate.py": {
+    "expected": "84db12eefc019fb04f200241ccaab2ddc6d6ddf2f0195269dca0f57a7fc7d501",
+    "actual": "84db12eefc019fb04f200241ccaab2ddc6d6ddf2f0195269dca0f57a7fc7d501",
+    "match": true
+  },
+  "scripts/train.py": {
+    "expected": "1042b204523d3eb584d74e51dec955c4bfc0e25e344814ba4820d2478d0861d9",
+    "actual": "1042b204523d3eb584d74e51dec955c4bfc0e25e344814ba4820d2478d0861d9",
+    "match": true
+  },
+  "split.json": {
+    "expected": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+    "actual": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+    "match": true
+  }
+}

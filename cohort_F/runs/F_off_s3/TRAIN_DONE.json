@@ -1,0 +1,10 @@
+{
+  "run": "F_off_s3",
+  "seed": 37303,
+  "on": 0,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "476fb66444cc87e98a14a7502ca9045050824e7908c421de19d3760f3e259845",
+  "final_sha256": "9534b6dff637a36070b4d0045399d43e7a162dfefe3312009ffccf2d53df8e89",
+  "test_used_for_selection": false
+}

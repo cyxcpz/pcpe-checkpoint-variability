@@ -1,0 +1,10 @@
+{
+  "run": "H7_rr_s2",
+  "seed": 6302,
+  "on": 1,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "67b8b5f28e24ca97cff521aa946d3ad8908d5f6610a9e8521f1401f2b9893790",
+  "final_sha256": "41afcc9cdb70302396a15c3269df1b0bb98ba4875c5c93ac01fdb51c2d94e31c",
+  "test_used_for_selection": false
+}

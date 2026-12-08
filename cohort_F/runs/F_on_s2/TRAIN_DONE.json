@@ -1,0 +1,10 @@
+{
+  "run": "F_on_s2",
+  "seed": 36302,
+  "on": 1,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "b5b3b1fb2b8a84df8e3191227414a120b09b0a6579f28bc8fd66dfdf0fde6ea7",
+  "final_sha256": "53d80ffbb44c14f212eaaa7a1c1f85448552ed7ad24172585854256bf12494a8",
+  "test_used_for_selection": false
+}

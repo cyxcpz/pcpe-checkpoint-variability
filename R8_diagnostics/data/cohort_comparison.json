@@ -1,0 +1,413 @@
+{
+  "method": "Reaggregate saved error_m against diameter/10000; average three inference repeats per model; all five models/arm retained. Welch intervals unadjusted, descriptive cross-cohort comparison. Weak count is exploratory common clean S<85%; no model matching or exclusion. H7 repeats C3 seed values and is not independent new-seed evidence.",
+  "cohorts": {
+    "C3": {
+      "arms": {
+        "on": {
+          "clean": {
+            "per_model_pct": [
+              94.91559135774844,
+              78.06369806817334,
+              77.58384923298775,
+              96.13883294796251,
+              94.4904403172472
+            ],
+            "mean_pct": 88.23848238482384,
+            "sd_pp": 9.528034224541663
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              64.07349394594864,
+              63.48176325799955,
+              66.54483976032422,
+              65.28181795579424,
+              67.91477089082817
+            ],
+            "mean_pct": 65.45933716217897,
+            "sd_pp": 1.8076465169846327
+          },
+          "clean_below_85_count": 2
+        },
+        "off": {
+          "clean": {
+            "per_model_pct": [
+              92.02655329305587,
+              91.63869620347582,
+              89.02066084881032,
+              88.8217597772308,
+              65.08043062081997
+            ],
+            "mean_pct": 85.31762014867856,
+            "sd_pp": 11.407246944113506
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              82.44449416971233,
+              84.35643072027051,
+              77.11394545138113,
+              84.72937022948211,
+              63.45192809726262
+            ],
+            "mean_pct": 78.41923373362174,
+            "sd_pp": 8.902174843050412
+          },
+          "clean_below_85_count": 1
+        }
+      },
+      "source_files": [
+        "perframe_C3/evals/C3_on_s1/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s1/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s1/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s1/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s1/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s1/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s2/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s3/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s4/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_on_s5/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/clean_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/clean_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/clean_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s1/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s2/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s3/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s4/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_C3/evals/C3_off_s5/gaussrms_phoxi_n3/perframe.npz"
+      ],
+      "contrasts": {
+        "clean": {
+          "ON_minus_OFF_pp": 2.9208622361452825,
+          "ci95": [
+            -12.492030884645438,
+            18.333755356936003
+          ],
+          "p_unadjusted": 0.6723383154400167,
+          "df": 7.754068915720329
+        },
+        "gaussrms_phoxi": {
+          "ON_minus_OFF_pp": -12.95989657144277,
+          "ci95": [
+            -23.908564359481957,
+            -2.011228783403583
+          ],
+          "p_unadjusted": 0.029704970258324977,
+          "df": 4.3292964554790325
+        }
+      }
+    },
+    "H7": {
+      "arms": {
+        "on": {
+          "clean": {
+            "per_model_pct": [
+              95.33576987146019,
+              76.57194003132692,
+              77.17610203624973,
+              94.09015191069341,
+              95.13438253648592
+            ],
+            "mean_pct": 87.66166927724323,
+            "sd_pp": 9.86138767449491
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              65.93570522861191,
+              57.49235474006116,
+              58.24817881206335,
+              60.070609880410736,
+              63.0441809005246
+            ],
+            "mean_pct": 60.95820591233435,
+            "sd_pp": 3.5096648359685325
+          },
+          "clean_below_85_count": 2
+        },
+        "off": {
+          "clean": {
+            "per_model_pct": [
+              90.75358643494691,
+              90.32097660426145,
+              87.89686979438602,
+              87.63581213793789,
+              88.58556475473011
+            ],
+            "mean_pct": 89.03856194525247,
+            "sd_pp": 1.419706906529045
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              82.4817881206335,
+              81.66132120036796,
+              73.07873996171155,
+              81.9000024862634,
+              84.60008453295542
+            ],
+            "mean_pct": 80.74438726038638,
+            "sd_pp": 4.439125085958197
+          },
+          "clean_below_85_count": 0
+        }
+      },
+      "source_files": [
+        "perframe_H7_H9/evals/H7_on_s1/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s1/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s1/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s1/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s1/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s1/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s2/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s3/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s4/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_on_s5/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/clean_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/clean_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/clean_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s1/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s2/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s3/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s4/gaussrms_phoxi_n3/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/gaussrms_phoxi_n1/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/gaussrms_phoxi_n2/perframe.npz",
+        "perframe_H7_H9/evals/H7_off_s5/gaussrms_phoxi_n3/perframe.npz"
+      ],
+      "contrasts": {
+        "clean": {
+          "ON_minus_OFF_pp": -1.3768926680092335,
+          "ci95": [
+            -13.55595202514442,
+            10.802166689125952
+          ],
+          "p_unadjusted": 0.7721456824246873,
+          "df": 4.165739028567984
+        },
+        "gaussrms_phoxi": {
+          "ON_minus_OFF_pp": -19.786181348052025,
+          "ci95": [
+            -25.676623383588016,
+            -13.895739312516035
+          ],
+          "p_unadjusted": 6.833000140509817e-05,
+          "df": 7.595710594845317
+        }
+      }
+    },
+    "H10": {
+      "arms": {
+        "on": {
+          "clean": {
+            "per_model_pct": [
+              95.36560503219711,
+              75.68185773600855,
+              90.71131995723628,
+              87.75515278088561,
+              94.75895676387957
+            ],
+            "mean_pct": 88.85457845404143,
+            "sd_pp": 7.991119246746818
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              64.56328783471321,
+              54.97128365779071,
+              52.616792222968094,
+              55.88871485045126,
+              62.91738146739266
+            ],
+            "mean_pct": 58.19149200666318,
+            "sd_pp": 5.236497288002716
+          },
+          "clean_below_85_count": 1
+        },
+        "off": {
+          "clean": {
+            "per_model_pct": [
+              56.39094005618955,
+              62.5071480072599,
+              61.060142711518864,
+              83.14562044703017,
+              89.99030357276051
+            ],
+            "mean_pct": 70.6188309589518,
+            "sd_pp": 14.931302747646118
+          },
+          "gaussrms_phoxi": {
+            "per_model_pct": [
+              35.51378633052386,
+              57.26361850774472,
+              56.67437408319037,
+              73.86937172124014,
+              79.8388901320206
+            ],
+            "mean_pct": 60.63200815494393,
+            "sd_pp": 17.335412407480355
+          },
+          "clean_below_85_count": 4
+        }
+      },
+      "source_files": [
+        "H10_H11/evals/H10_on_s1/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s1/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s1/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s2/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s2/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s2/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s3/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s3/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s3/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s4/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s4/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s4/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s5/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s5/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s5/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s1/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s1/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s1/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s2/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s2/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s2/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s3/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s3/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s3/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s4/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s4/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s4/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_on_s5/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_on_s5/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_on_s5/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s1/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s1/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s1/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s2/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s2/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s2/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s3/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s3/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s3/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s4/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s4/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s4/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s5/clean_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s5/clean_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s5/clean_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s1/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s1/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s1/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s2/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s2/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s2/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s3/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s3/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s3/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s4/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s4/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s4/gaussrms_phoxi_n3/perframe.npz",
+        "H10_H11/evals/H10_off_s5/gaussrms_phoxi_n1/perframe.npz",
+        "H10_H11/evals/H10_off_s5/gaussrms_phoxi_n2/perframe.npz",
+        "H10_H11/evals/H10_off_s5/gaussrms_phoxi_n3/perframe.npz"
+      ],
+      "contrasts": {
+        "clean": {
+          "ON_minus_OFF_pp": 18.235747495089626,
+          "ci95": [
+            -0.21024769084500505,
+            36.68174268102426
+          ],
+          "p_unadjusted": 0.051944140881579594,
+          "df": 6.117704848085182
+        },
+        "gaussrms_phoxi": {
+          "ON_minus_OFF_pp": -2.44051614828075,
+          "ci95": [
+            -23.629952869633293,
+            18.748920573071793
+          ],
+          "p_unadjusted": 0.7759581447545917,
+          "df": 4.723939894948208
+        }
+      }
+    }
+  }
+}

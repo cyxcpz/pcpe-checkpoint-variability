@@ -1,0 +1,10 @@
+DATA_READY
+[XFZ] Installing PyTorch 1.8.1+cu102...
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'torch'
+[TRAIN] scale=0.1 seed=5002 at 2026年 04月 14日 星期二 15:33:36 CST
+[DONE] scale=0.1 seed=5002 exit=1 at 2026年 04月 14日 星期二 15:33:36 CST
+[TRAIN] scale=0.1 seed=5003 at 2026年 04月 14日 星期二 15:33:36 CST
+[DONE] scale=0.1 seed=5003 exit=1 at 2026年 04月 14日 星期二 15:33:36 CST
+[XFZ-FINISH] at 2026年 04月 14日 星期二 15:33:36 CST

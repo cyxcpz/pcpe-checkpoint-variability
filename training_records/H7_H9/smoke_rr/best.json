@@ -1,0 +1,18 @@
+{
+  "epoch": 0,
+  "validation": {
+    "n": 8,
+    "mean_mm": 2498.965749770412,
+    "median_mm": 2508.31863939398,
+    "p95_mm": 2541.592378534975,
+    "success_pct": 0.0,
+    "per_object": {
+      "1": {
+        "n": 8,
+        "success_pct": 0.0
+      }
+    }
+  },
+  "selection": "minimum validation mean ADD(-S), never test",
+  "checkpoint_sha256": "1e02c1e59ab765274d31832679abc282e6f3add715703dcb96bdf41502d73b4c"
+}

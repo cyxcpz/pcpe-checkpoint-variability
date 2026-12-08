@@ -1,0 +1,10 @@
+{
+  "run": "H7_lb_s2",
+  "seed": 6302,
+  "on": 1,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "f429d10ceab0c24a9a0f1f6eb951ab4a0fabe325cb8b255edbde11b8b60358fe",
+  "final_sha256": "965fc632a3d7880eddbaf43a81e0024d5fabe0714a14d722ad79895cef2bab3d",
+  "test_used_for_selection": false
+}

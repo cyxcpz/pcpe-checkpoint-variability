@@ -1,0 +1,42 @@
+{
+  "at": "2026-10-25 15:16:53",
+  "batch": "C3",
+  "predecessor": "C2",
+  "change": "full FP32 training (no autocast)",
+  "evidence": {
+    "diagnostics/c2_C2_off_s4/replay.json": "669d46f4090b81f179b938f13631761295a3e79cc9d585e8520b16991f71ff03",
+    "diagnostics/c2_C2_off_s3/replay.json": "75a4a4cdf761e0172e0a9118963a49a92f521808c5e0dda4cef1968c5b4ee91b"
+  },
+  "failure_states": {
+    "diagnostics/c2_C2_off_s4/failure.pth": "cd0ed9f25bf9f080eb42691f608247a47e572d64361ce9d84a734f371e54e8e3",
+    "diagnostics/c2_C2_off_s3/failure.pth": "0149a90d690edf9363bdff0152761cb141c75e37fac294c2e1916857c25aafb6"
+  },
+  "sources": {
+    "PROTOCOL.txt": "63334a1def188ae1fbecc3366b90a519aa842f69cec92eb8e8531c9891187397",
+    "code/lib/loss.py": "bb7a10a9cf5951f07a6e66b67b22ded929ac83bcfcac5c7ae99bd8dcb42170c6",
+    "code/lib/network.py": "cd9e9ad37da44020b84b7fcefff692f9182878652d0db57d8f288273cdaa6af4",
+    "code/lib/pspnet.py": "db12780afaca5f1fcd887c2c5ce3f15b386e4ea0e7df5e9ad9653e051e9b6f94",
+    "scripts/analyze.py": "0cb9c716ba9ec76d65b62c895316f3ebcee2a9152329898995698e0e873ce949",
+    "scripts/core.py": "3610bf366886371a8ce2088430c2ada7fbf652e2f6ac614945c9f34e55f76503",
+    "scripts/dataset.py": "6025a4eac76246b11a1187a6f49f79770bd3318c04c0bee4e06cb60c6b068a88",
+    "scripts/diagnose.py": "7e9fc48e1d8a122e4e94a4b8decd99ff14718d5cbbc2feb0260c08b53906e513",
+    "scripts/drain.py": "6d8f6b8acb12fce6a0ddbcc542798be86582e9db529133574fe444b45f21da7c",
+    "scripts/eval_linemod.py": "cc8bb13bf07568837694050cd611dd6be20da83f35e2e7a4ae8bd5eab66dfa72",
+    "scripts/evaluate.py": "84db12eefc019fb04f200241ccaab2ddc6d6ddf2f0195269dca0f57a7fc7d501",
+    "scripts/experiment_queue.py": "327a0ad302e0b3accd3cf0b8d12b299aad30614a0cb40b17fb5a27dcc19535a1",
+    "scripts/freeze.py": "9f9b41abcef00e50b9dece32c86cc7b610cde78793e6e9632e5a27f061ef3058",
+    "scripts/freeze_c2.py": "12ce22ee9febd57b382d8d5c3adeb6a2e52edf1b0fd31527897c9b9a04c1cfbc",
+    "scripts/preflight.py": "c67ca3987f9c2863707a6bcf100255fb903f967f65fd701a912d583b5dc7f348",
+    "scripts/prepare.py": "04cdbb772ebc1ae21ca2639ab938fe804ae6e8f5905848150390cc52a1986d98",
+    "scripts/replay.py": "dd7cbbf9136e97b16aa05eb23cccd642913364a0c33ec8273588c6502049ada4",
+    "scripts/test_fix.py": "3fe75e2221f178e11541365cc1bb3ae235a63190af231e83e267d76ea775409f",
+    "scripts/timing_c3.py": "f979cfc78b60b2d2133571a0d18b1d53984ac5aec780bc1f552c0d6d8bbd6a42",
+    "scripts/train.py": "1042b204523d3eb584d74e51dec955c4bfc0e25e344814ba4820d2478d0861d9",
+    "scripts/train_v2.py": "8f6c3972364908be1fdee56983fad369a9fb5d7de0d549373d07c8c439481ff7",
+    "scripts/validate_c2.py": "fb56f1fcfb0d494013d7f2392f64360f74a27a8d1b74907d2a3819a4adb98b88",
+    "scripts/verify_resume.py": "e5d7b06e0a9950ba018452964dfdbd78f9b4d965c1ef0afcead928a72c0bff25",
+    "split.json": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd"
+  },
+  "all_ten_models_from_scratch": true,
+  "old_successes_not_pooled": true
+}

@@ -1,0 +1,37 @@
+
+# How to integrate TEFusion into your DenseFusion codebase
+#
+# 1) Place te_fusion.py in your project's module path (e.g., libs/fusion/te_fusion.py)
+# 2) In the file where DF currently concatenates image & point features and sends them to an MLP,
+#    import TEFusion and replace the MLP with TEFusion.
+#
+# Pseudo-diff (typical DF forward):
+#
+# BEFORE
+# -------
+# fusion = torch.cat([img_feat, geo_feat], dim=-1)      # [B,N,C_rgb+C_geo]
+# fusion = self.fusion_mlp(fusion)                      # [B,N,C_mid]
+#
+# AFTER
+# ------
+# from te_fusion import TEFusion
+# self.te = TEFusion(in_ch=C_rgb+C_geo, d_model=256, n_heads=8, n_layers=4, dropout=0.0, use_pcpe=True)
+#
+# # forward:
+# fusion = torch.cat([img_feat, geo_feat], dim=-1)      # [B,N,C_rgb+C_geo]
+# xyz    = points_xyz                                    # [B,N,3] point cloud used for PE
+# fusion = self.te(fusion, xyz)                          # [B,N,256]
+#
+# # then pass 'fusion' to your existing pose/regression heads as before.
+#
+# 3) Hyperparameters:
+#    - d_model=256, n_heads=8, n_layers=4 is a safe starting point.
+#    - Keep N=500 (LM) / 1000 (YCB) to control memory. Use AMP if available.
+#
+# 4) Sanity checks:
+#    - Overfit a tiny batch (8 frames) for 200-500 iters: loss should drop close to 0.
+#    - If shapes misalign, print fusion.shape right after TEFusion forward.
+#
+# 5) Optional:
+#    - If VRAM is tight, try n_layers=2 or d_model=192.
+#    - You can disable PC-PE by use_pcpe=False to debug convergence, then re-enable.

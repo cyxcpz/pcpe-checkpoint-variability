@@ -1,0 +1,102 @@
+{
+ "F_on_s1": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0048
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0028
+  }
+ },
+ "F_on_s2": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0093
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0018
+  }
+ },
+ "F_on_s3": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0107
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0365
+  }
+ },
+ "F_on_s4": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.01
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0206
+  }
+ },
+ "F_on_s5": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0296
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0034
+  }
+ },
+ "F_off_s1": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0225
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0089
+  }
+ },
+ "F_off_s2": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0054
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0075
+  }
+ },
+ "F_off_s3": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0038
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0032
+  }
+ },
+ "F_off_s4": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0059
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0086
+  }
+ },
+ "F_off_s5": {
+  "clean": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0034
+  },
+  "noisy": {
+   "oracle_mismatch_frames": 0,
+   "rot_bias_max_abs_diff_deg": 0.0049
+  }
+ }
+}

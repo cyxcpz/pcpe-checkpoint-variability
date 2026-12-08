@@ -1,0 +1,24 @@
+{
+  "run": "H11_control_s5",
+  "seed": 26305,
+  "on": 1,
+  "epochs": 10,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "53d199b8bc48ce29006d0fef3b1ad27b16673d38745eeac95e40c6b2e443ba57",
+  "final_sha256": "53d199b8bc48ce29006d0fef3b1ad27b16673d38745eeac95e40c6b2e443ba57",
+  "test_used_for_selection": false,
+  "frozen_parameters_unchanged": true,
+  "identity": {
+    "protocol_sha256": "0899a6625ba4c2034646c6638984b1bfca780b7cd0ae5747c6af63131779b93e",
+    "run": "H11_control_s5",
+    "seed": 26305,
+    "on": 1,
+    "epochs": 10,
+    "smoke": false,
+    "precision_protocol": "C3_full_fp32_no_amp",
+    "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+    "confidence_weight": 0.015,
+    "source_sha256": "242f4ed7edeae228f140b81b18f684b8cf0f841c7b7a3af547bc05fca46cf101",
+    "frozen_sha256": "ffcb139d8bee064ada295ffbce698815506c323866196ae0232ab2aeab6c93d9"
+  }
+}

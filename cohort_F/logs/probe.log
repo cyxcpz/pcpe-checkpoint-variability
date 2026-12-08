@@ -1,0 +1,29 @@
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s1 {'conv1_t': 0.997, 'conv2_t': 0.957, 'conv3_t': 0.086, 'conv1_r': 0.997, 'conv2_r': 0.949, 'conv3_r': 0.977, 'conv1_c': 0.988, 'conv2_c': 0.965, 'conv3_c': 0.984, 'offset_within_frame_sd_mm_median': 59.515}
+F_on_s2 {'conv1_t': 0.958, 'conv2_t': 0.938, 'conv3_t': 0.07, 'conv1_r': 0.981, 'conv2_r': 0.969, 'conv3_r': 0.883, 'conv1_c': 0.948, 'conv2_c': 0.934, 'conv3_c': 1.0, 'offset_within_frame_sd_mm_median': 60.717}
+F_on_s3 {'conv1_t': 0.716, 'conv2_t': 0.531, 'conv3_t': 0.07, 'conv1_r': 0.866, 'conv2_r': 0.922, 'conv3_r': 0.945, 'conv1_c': 0.817, 'conv2_c': 0.93, 'conv3_c': 0.961, 'offset_within_frame_sd_mm_median': 60.46}
+F_on_s4 {'conv1_t': 0.573, 'conv2_t': 0.25, 'conv3_t': 0.422, 'conv1_r': 0.805, 'conv2_r': 0.93, 'conv3_r': 0.898, 'conv1_c': 0.728, 'conv2_c': 0.852, 'conv3_c': 0.961, 'offset_within_frame_sd_mm_median': 59.613}
+F_on_s5 {'conv1_t': 0.547, 'conv2_t': 0.406, 'conv3_t': 0.344, 'conv1_r': 0.809, 'conv2_r': 0.93, 'conv3_r': 0.938, 'conv1_c': 0.739, 'conv2_c': 0.867, 'conv3_c': 0.953, 'offset_within_frame_sd_mm_median': 59.781}
+F_off_s1 {'conv1_t': 0.98, 'conv2_t': 0.938, 'conv3_t': 0.125, 'conv1_r': 0.988, 'conv2_r': 0.914, 'conv3_r': 0.867, 'conv1_c': 0.97, 'conv2_c': 0.91, 'conv3_c': 0.992, 'offset_within_frame_sd_mm_median': 59.627}
+F_off_s2 {'conv1_t': 0.948, 'conv2_t': 0.918, 'conv3_t': 0.086, 'conv1_r': 0.972, 'conv2_r': 0.914, 'conv3_r': 0.883, 'conv1_c': 0.941, 'conv2_c': 0.902, 'conv3_c': 0.883, 'offset_within_frame_sd_mm_median': 59.67}
+F_off_s3 {'conv1_t': 0.412, 'conv2_t': 0.574, 'conv3_t': 0.43, 'conv1_r': 0.744, 'conv2_r': 0.668, 'conv3_r': 0.773, 'conv1_c': 0.644, 'conv2_c': 0.68, 'conv3_c': 0.781, 'offset_within_frame_sd_mm_median': 59.799}
+F_off_s4 {'conv1_t': 0.994, 'conv2_t': 0.969, 'conv3_t': 0.078, 'conv1_r': 0.997, 'conv2_r': 0.98, 'conv3_r': 0.977, 'conv1_c': 0.986, 'conv2_c': 0.977, 'conv3_c': 0.977, 'offset_within_frame_sd_mm_median': 58.969}
+F_off_s5 {'conv1_t': 0.997, 'conv2_t': 0.934, 'conv3_t': 0.07, 'conv1_r': 0.998, 'conv2_r': 0.961, 'conv3_r': 0.961, 'conv1_c': 0.988, 'conv2_c': 0.941, 'conv3_c': 0.992, 'offset_within_frame_sd_mm_median': 59.155}

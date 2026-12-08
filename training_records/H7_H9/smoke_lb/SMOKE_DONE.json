@@ -1,0 +1,21 @@
+{
+  "epoch": 0,
+  "train_mean_mm": 2252.5084763765335,
+  "validation": {
+    "n": 8,
+    "mean_mm": 1173.703380888663,
+    "median_mm": 1168.5755546870494,
+    "p95_mm": 1224.0713398247535,
+    "success_pct": 0.0,
+    "per_object": {
+      "1": {
+        "n": 8,
+        "success_pct": 0.0
+      }
+    }
+  },
+  "updates": 2,
+  "skipped_updates": 0,
+  "elapsed_seconds": 0.9651327133178711,
+  "projection_max_change": 0.00020012259483337402
+}

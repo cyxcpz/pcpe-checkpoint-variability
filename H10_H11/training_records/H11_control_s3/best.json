@@ -1,0 +1,5 @@
+{
+  "epoch": 9,
+  "selection": "fixed final H11 epoch, not validation/test selected",
+  "checkpoint_sha256": "a93ac301de54e7975fb030ac9c8f1c1eb937bf364ec346a1a36e4feb8f1163ae"
+}

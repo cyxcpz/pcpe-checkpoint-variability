@@ -1,0 +1,53 @@
+{
+ "checkpoint": "pose_model_9_0.01310166542980859.pth",
+ "sha256": "789f09949abe244b24f31a5824c3f8cc72f8cbdfafee2be1c20145d36b221ba3",
+ "frames": 13407,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+ "elapsed_s": 417.4,
+ "clean": {
+  "success_selected": 85.23159543522041,
+  "success_clean_index": 85.23159543522041,
+  "success_random_point": 84.95811143432536,
+  "success_oracle": 88.37920489296636,
+  "success_logit_argmax": 85.23159543522041,
+  "share_conf_exact_1": 0.021705079436115462,
+  "share_conf_ge_099": 24.422391288133063,
+  "frames_max_tied": 3.41612590437831,
+  "median_hyp_iqr_mm": 1.0445755906403065,
+  "dS_pp": 0.0,
+  "drift_pp": 0.0,
+  "switch_pp": 0.0,
+  "switched_frames_pct": 0.0
+ },
+ "gauss16": {
+  "success_selected": 80.07757141791602,
+  "success_clean_index": 84.4633400462445,
+  "success_random_point": 84.3159394346237,
+  "success_oracle": 88.5507570672037,
+  "success_logit_argmax": 80.18945327067951,
+  "share_conf_exact_1": 0.021973595882747818,
+  "share_conf_ge_099": 24.393853956888194,
+  "frames_max_tied": 1.4097113448198701,
+  "median_hyp_iqr_mm": 1.281227101571858,
+  "dS_pp": -5.154024017304392,
+  "drift_pp": -0.7682553889759136,
+  "switch_pp": -4.38576862832848,
+  "switched_frames_pct": 86.52196613709256
+ },
+ "gauss35": {
+  "success_selected": 68.33743566793467,
+  "success_clean_index": 82.80002983516074,
+  "success_random_point": 82.40892071306034,
+  "success_oracle": 88.62534496904601,
+  "success_logit_argmax": 68.2106362348027,
+  "share_conf_exact_1": 0.024002386812858954,
+  "share_conf_ge_099": 24.2959797120907,
+  "frames_max_tied": 1.3500410233460132,
+  "median_hyp_iqr_mm": 1.6683484427630901,
+  "dS_pp": -16.894159767285743,
+  "drift_pp": -2.431565600059671,
+  "switch_pp": -14.462594167226072,
+  "switched_frames_pct": 93.18266577161185
+ }
+}

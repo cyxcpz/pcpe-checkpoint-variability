@@ -1,0 +1,10 @@
+{
+  "run": "H9_co_s5",
+  "seed": 6305,
+  "on": 1,
+  "epochs": 120,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "811ec73f09ee4712a0dcfeac8aa79902dc329f3ba2ebe1e0a86a006e83f1f073",
+  "final_sha256": "39c43623fe99a2e9a326f533df38da1fe63a537cedbcff52ad927ac649942ede",
+  "test_used_for_selection": false
+}

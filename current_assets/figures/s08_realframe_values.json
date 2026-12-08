@@ -1,0 +1,68 @@
+{
+ "Holepuncher_C3_on_s1": {
+  "sel_clean": 0,
+  "sel_noisy": 0,
+  "add_sel_clean": 4.98,
+  "add_sel_noisy": 20.15,
+  "thr_mm": 14.55,
+  "axis_lim_mm": 30.0,
+  "n_outside": {
+   "clean": 0,
+   "noisy": 0
+  },
+  "n_conf_eq1_clean": 500,
+  "n_conf_eq1_noisy": 500
+ },
+ "Holepuncher_C3_on_s2": {
+  "sel_clean": 215,
+  "sel_noisy": 347,
+  "add_sel_clean": 14.74,
+  "add_sel_noisy": 21.65,
+  "thr_mm": 14.55,
+  "axis_lim_mm": 150.0,
+  "n_outside": {
+   "clean": 0,
+   "noisy": 1
+  },
+  "n_conf_eq1_clean": 0,
+  "n_conf_eq1_noisy": 0
+ },
+ "Holepuncher_depth_range_clean_mm": [
+  668.0,
+  841.0
+ ],
+ "Holepuncher_noise_rms_mm": 37.04,
+ "Driller_C3_on_s1": {
+  "sel_clean": 0,
+  "sel_noisy": 0,
+  "add_sel_clean": 4.67,
+  "add_sel_noisy": 13.52,
+  "thr_mm": 26.15,
+  "axis_lim_mm": 20.0,
+  "n_outside": {
+   "clean": 0,
+   "noisy": 1
+  },
+  "n_conf_eq1_clean": 494,
+  "n_conf_eq1_noisy": 493
+ },
+ "Driller_C3_on_s2": {
+  "sel_clean": 52,
+  "sel_noisy": 52,
+  "add_sel_clean": 28.22,
+  "add_sel_noisy": 20.97,
+  "thr_mm": 26.15,
+  "axis_lim_mm": 175.0,
+  "n_outside": {
+   "clean": 2,
+   "noisy": 2
+  },
+  "n_conf_eq1_clean": 0,
+  "n_conf_eq1_noisy": 0
+ },
+ "Driller_depth_range_clean_mm": [
+  910.0,
+  1387.0
+ ],
+ "Driller_noise_rms_mm": 34.4
+}

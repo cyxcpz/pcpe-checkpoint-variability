@@ -1,0 +1,140 @@
+{
+ "run": "F_off_s5",
+ "on": 0,
+ "sigma_mm": 35.86133333333333,
+ "seed": 903,
+ "frames": 13407,
+ "complete_test": true,
+ "checkpoint_sha256": "621cd84972fd2ee6df33b9768862ff2cb7b170a5b2329638bfa6c6507365cb18",
+ "elapsed_s": 2941.6,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+ "modes": {
+  "clean": {
+   "spec": {
+    "cat": "c",
+    "geo": "c",
+    "anchor": "c",
+    "lin": "c",
+    "low": "c",
+    "high": "c"
+   },
+   "success_pct": 83.94123077392578,
+   "random_pct": 83.51570892333984,
+   "oracle_pct": 88.28224182128906,
+   "oracle_nonsym_pct": 86.11356353759766,
+   "rot_bias_deg_median": 10.454646110534668,
+   "rot_spread_deg_median": 0.919409990310669,
+   "tr_bias_mm_median": 4.8507771492004395,
+   "tr_spread_mm_median": 3.5434155464172363,
+   "tr_err_mm_median": 6.056731700897217,
+   "sel_rot_err_deg_median": 10.467718124389648,
+   "sel_tr_err_mm_median": 6.061287879943848
+  },
+  "noisy": {
+   "spec": {
+    "cat": "n",
+    "geo": "n",
+    "anchor": "n",
+    "lin": "n",
+    "low": "n",
+    "high": "n"
+   },
+   "success_pct": 72.98426055908203,
+   "random_pct": 72.87818908691406,
+   "oracle_pct": 88.03610229492188,
+   "oracle_nonsym_pct": 85.82168579101562,
+   "rot_bias_deg_median": 11.34305477142334,
+   "rot_spread_deg_median": 1.1750316619873047,
+   "tr_bias_mm_median": 6.872389793395996,
+   "tr_spread_mm_median": 6.254645347595215,
+   "tr_err_mm_median": 8.851343154907227,
+   "sel_rot_err_deg_median": 11.43915843963623,
+   "sel_tr_err_mm_median": 9.226297378540039
+  },
+  "rescue_geo": {
+   "spec": {
+    "cat": "n",
+    "geo": "c",
+    "anchor": "n",
+    "lin": "n",
+    "low": "n",
+    "high": "n"
+   },
+   "success_pct": 35.27261734008789,
+   "random_pct": 35.200927734375,
+   "oracle_pct": 88.47616577148438,
+   "oracle_nonsym_pct": 86.34353637695312,
+   "rot_bias_deg_median": 10.45466423034668,
+   "rot_spread_deg_median": 0.9189842343330383,
+   "tr_bias_mm_median": 5.028613090515137,
+   "tr_spread_mm_median": 24.740190505981445,
+   "tr_err_mm_median": 25.27872085571289,
+   "sel_rot_err_deg_median": 10.466533660888672,
+   "sel_tr_err_mm_median": 25.708698272705078
+  },
+  "rescue_anchor": {
+   "spec": {
+    "cat": "n",
+    "geo": "n",
+    "anchor": "c",
+    "lin": "n",
+    "low": "n",
+    "high": "n"
+   },
+   "success_pct": 45.558292388916016,
+   "random_pct": 41.81226348876953,
+   "oracle_pct": 87.76012420654297,
+   "oracle_nonsym_pct": 85.49443054199219,
+   "rot_bias_deg_median": 11.34305477142334,
+   "rot_spread_deg_median": 1.1750316619873047,
+   "tr_bias_mm_median": 6.757411003112793,
+   "tr_spread_mm_median": 20.290090560913086,
+   "tr_err_mm_median": 20.843250274658203,
+   "sel_rot_err_deg_median": 11.43915843963623,
+   "sel_tr_err_mm_median": 18.643966674804688
+  },
+  "rescue_geo+anchor": {
+   "spec": {
+    "cat": "n",
+    "geo": "c",
+    "anchor": "c",
+    "lin": "n",
+    "low": "n",
+    "high": "n"
+   },
+   "success_pct": 83.94868469238281,
+   "random_pct": 83.51563262939453,
+   "oracle_pct": 88.28224182128906,
+   "oracle_nonsym_pct": 86.11356353759766,
+   "rot_bias_deg_median": 10.45466423034668,
+   "rot_spread_deg_median": 0.9189842343330383,
+   "tr_bias_mm_median": 4.850775718688965,
+   "tr_spread_mm_median": 3.5434868335723877,
+   "tr_err_mm_median": 6.056731700897217,
+   "sel_rot_err_deg_median": 10.466533660888672,
+   "sel_tr_err_mm_median": 6.061287879943848
+  },
+  "rescue_cat+anchor": {
+   "spec": {
+    "cat": "c",
+    "geo": "n",
+    "anchor": "c",
+    "lin": "n",
+    "low": "n",
+    "high": "n"
+   },
+   "success_pct": 45.558292388916016,
+   "random_pct": 41.812294006347656,
+   "oracle_pct": 87.76012420654297,
+   "oracle_nonsym_pct": 85.49443054199219,
+   "rot_bias_deg_median": 11.342950820922852,
+   "rot_spread_deg_median": 1.1746985912322998,
+   "tr_bias_mm_median": 6.757383346557617,
+   "tr_spread_mm_median": 20.28992462158203,
+   "tr_err_mm_median": 20.843250274658203,
+   "sel_rot_err_deg_median": 11.43915843963623,
+   "sel_tr_err_mm_median": 18.643966674804688
+  }
+ }
+}

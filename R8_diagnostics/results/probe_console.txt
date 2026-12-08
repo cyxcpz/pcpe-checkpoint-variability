@@ -1,0 +1,7 @@
+dead heads 14 weak among dead 14.0 weak total 15.0
+weak not dead [('H10_off_s4', 'H10', 83.14562044703017)]
+near-dead (1-5 ch) [('H7_rr_s3', 86.9, 5, 0.137), ('H9_co_s3', 88.0, 3, 0.201), ('H10_on_s4', 87.8, 2, 0.187)]
+active channels range among others 9 88
+clean dead 56.39094005618955 78.99604684120236 clean others 83.14562044703017
+spearman active channels vs clean SignificanceResult(statistic=np.float64(0.714094575541259), pvalue=np.float64(3.635880652337894e-08))
+n other models >=90: 20 their active channels 9 88 offset sd 59.021251276135445

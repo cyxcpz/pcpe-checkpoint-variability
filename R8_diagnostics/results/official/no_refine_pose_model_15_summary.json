@@ -1,0 +1,105 @@
+{
+ "checkpoint": "no_refine_pose_model_15_0.011377632944034037.pth",
+ "sha256": "5c4d3f2f81e902f393c197dbea6b05715fad1650a52f14356b566897f7cb1793",
+ "frames": 13407,
+ "share_conf_exact_1": 73.3805623927799,
+ "share_conf_ge_099": 98.62164540911465,
+ "frames_any_exact_1": 84.40366972477065,
+ "frames_max_tied": 92.41441038263594,
+ "median_tie_count": 473.0,
+ "median_tie_count_tied_frames": 479.0,
+ "frames_all500_tied": 17.975684343999404,
+ "median_max_conf": 1.0,
+ "median_conf": 1.0,
+ "success_selected": 89.31155366599538,
+ "success_logit_argmax": 89.51294100096965,
+ "success_random_tie": 89.85654992062142,
+ "success_random_point": 89.77942865667188,
+ "success_oracle": 91.68344894458119,
+ "mean_sel_err_mm": 11.454912833869457,
+ "median_hyp_iqr_mm": 0.8847350254654884,
+ "per_object": {
+  "1": {
+   "n": 1050,
+   "success": 83.52380952380952,
+   "frames_max_tied": 99.71428571428571,
+   "share_exact1": 94.50190476190477
+  },
+  "2": {
+   "n": 1031,
+   "success": 93.69544131910766,
+   "frames_max_tied": 84.86905916585839,
+   "share_exact1": 55.529388942774005
+  },
+  "4": {
+   "n": 1020,
+   "success": 84.11764705882354,
+   "frames_max_tied": 99.50980392156863,
+   "share_exact1": 88.41980392156863
+  },
+  "5": {
+   "n": 1016,
+   "success": 85.72834645669292,
+   "frames_max_tied": 93.01181102362204,
+   "share_exact1": 63.68031496062992
+  },
+  "6": {
+   "n": 1002,
+   "success": 93.41317365269461,
+   "frames_max_tied": 99.9001996007984,
+   "share_exact1": 95.19081836327345
+  },
+  "8": {
+   "n": 1009,
+   "success": 83.54806739345887,
+   "frames_max_tied": 67.69078295341923,
+   "share_exact1": 10.766699702675917
+  },
+  "9": {
+   "n": 1065,
+   "success": 79.24882629107981,
+   "frames_max_tied": 98.96713615023475,
+   "share_exact1": 91.1637558685446
+  },
+  "10": {
+   "n": 1065,
+   "success": 100.0,
+   "frames_max_tied": 100.0,
+   "share_exact1": 98.72262910798122
+  },
+  "11": {
+   "n": 1036,
+   "success": 100.0,
+   "frames_max_tied": 100.0,
+   "share_exact1": 98.5100386100386
+  },
+  "12": {
+   "n": 1051,
+   "success": 84.87155090390105,
+   "frames_max_tied": 99.80970504281636,
+   "share_exact1": 92.52254995242626
+  },
+  "13": {
+   "n": 979,
+   "success": 92.74770173646579,
+   "frames_max_tied": 76.40449438202246,
+   "share_exact1": 35.78855975485189
+  },
+  "14": {
+   "n": 1042,
+   "success": 90.01919385796545,
+   "frames_max_tied": 86.9481765834933,
+   "share_exact1": 45.757197696737045
+  },
+  "15": {
+   "n": 1041,
+   "success": 90.29779058597502,
+   "frames_max_tied": 92.79538904899135,
+   "share_exact1": 78.73256484149856
+  }
+ },
+ "torch": "2.0.1+cu118",
+ "gpu": "NVIDIA GeForce RTX 4070 Ti",
+ "elapsed_s": 517.5986452102661,
+ "protocol": "official test mode with GT masks and GT obj_bb, all test.txt frames (stride removed), 500 points, per-frame seed 271130+index; estimator only, no refiner; FP32 native"
+}

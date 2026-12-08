@@ -1,0 +1,408 @@
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 clean_n1 0 13407
+F_on_s5 clean_n1 1000 13407
+F_on_s5 clean_n1 2000 13407
+F_on_s5 clean_n1 3000 13407
+F_on_s5 clean_n1 4000 13407
+F_on_s5 clean_n1 5000 13407
+F_on_s5 clean_n1 6000 13407
+F_on_s5 clean_n1 7000 13407
+F_on_s5 clean_n1 8000 13407
+F_on_s5 clean_n1 9000 13407
+F_on_s5 clean_n1 10000 13407
+F_on_s5 clean_n1 11000 13407
+F_on_s5 clean_n1 12000 13407
+F_on_s5 clean_n1 13000 13407
+{"n": 13407, "mean_mm": 10.380127058960063, "median_mm": 7.382846268206068, "p95_mm": 27.135716341336398, "success_pct": 91.4074737077646, "per_object": {"1": {"n": 1050, "success_pct": 82.85714285714286}, "2": {"n": 1031, "success_pct": 90.3976721629486}, "4": {"n": 1020, "success_pct": 90.68627450980392}, "5": {"n": 1016, "success_pct": 87.10629921259843}, "6": {"n": 1002, "success_pct": 92.51497005988024}, "8": {"n": 1009, "success_pct": 90.28741328047572}, "9": {"n": 1065, "success_pct": 85.25821596244131}, "10": {"n": 1065, "success_pct": 99.90610328638498}, "11": {"n": 1036, "success_pct": 100.0}, "12": {"n": 1051, "success_pct": 90.19980970504282}, "13": {"n": 979, "success_pct": 91.93054136874362}, "14": {"n": 1042, "success_pct": 93.76199616122841}, "15": {"n": 1041, "success_pct": 93.37175792507205}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "53dea7720b89ee63a5ac49fce5775d237350cf674eae80238eca375d7e465e4b", "geom
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gauss16_n1 0 13407
+F_on_s5 gauss16_n1 1000 13407
+F_on_s5 gauss16_n1 2000 13407
+F_on_s5 gauss16_n1 3000 13407
+F_on_s5 gauss16_n1 4000 13407
+F_on_s5 gauss16_n1 5000 13407
+F_on_s5 gauss16_n1 6000 13407
+F_on_s5 gauss16_n1 7000 13407
+F_on_s5 gauss16_n1 8000 13407
+F_on_s5 gauss16_n1 9000 13407
+F_on_s5 gauss16_n1 10000 13407
+F_on_s5 gauss16_n1 11000 13407
+F_on_s5 gauss16_n1 12000 13407
+F_on_s5 gauss16_n1 13000 13407
+{"n": 13407, "mean_mm": 13.17898850625841, "median_mm": 9.810659038457175, "p95_mm": 32.207505150107075, "success_pct": 80.86820317744461, "per_object": {"1": {"n": 1050, "success_pct": 36.19047619047619}, "2": {"n": 1031, "success_pct": 90.00969932104753}, "4": {"n": 1020, "success_pct": 75.7843137254902}, "5": {"n": 1016, "success_pct": 83.26771653543307}, "6": {"n": 1002, "success_pct": 89.22155688622755}, "8": {"n": 1009, "success_pct": 90.28741328047572}, "9": {"n": 1065, "success_pct": 55.774647887323944}, "10": {"n": 1065, "success_pct": 99.81220657276995}, "11": {"n": 1036, "success_pct": 100.0}, "12": {"n": 1051, "success_pct": 58.03996194100856}, "13": {"n": 979, "success_pct": 90.9090909090909}, "14": {"n": 1042, "success_pct": 92.80230326295586}, "15": {"n": 1041, "success_pct": 91.25840537944285}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "1e850da05bcf4cdd0a5c026a6e9878bbfc5693702b2b4d0eb58f17ac73574360", "geom
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_phoxi_n1 0 13407
+F_on_s5 gaussrms_phoxi_n1 1000 13407
+F_on_s5 gaussrms_phoxi_n1 2000 13407
+F_on_s5 gaussrms_phoxi_n1 3000 13407
+F_on_s5 gaussrms_phoxi_n1 4000 13407
+F_on_s5 gaussrms_phoxi_n1 5000 13407
+F_on_s5 gaussrms_phoxi_n1 6000 13407
+F_on_s5 gaussrms_phoxi_n1 7000 13407
+F_on_s5 gaussrms_phoxi_n1 8000 13407
+F_on_s5 gaussrms_phoxi_n1 9000 13407
+F_on_s5 gaussrms_phoxi_n1 10000 13407
+F_on_s5 gaussrms_phoxi_n1 11000 13407
+F_on_s5 gaussrms_phoxi_n1 12000 13407
+F_on_s5 gaussrms_phoxi_n1 13000 13407
+{"n": 13407, "mean_mm": 24.61311858671401, "median_mm": 19.842754479067686, "p95_mm": 62.736066335020226, "success_pct": 49.62333109569628, "per_object": {"1": {"n": 1050, "success_pct": 2.0}, "2": {"n": 1031, "success_pct": 76.72162948593598}, "4": {"n": 1020, "success_pct": 13.23529411764706}, "5": {"n": 1016, "success_pct": 35.826771653543304}, "6": {"n": 1002, "success_pct": 25.848303393213573}, "8": {"n": 1009, "success_pct": 77.998017839445}, "9": {"n": 1065, "success_pct": 5.539906103286385}, "10": {"n": 1065, "success_pct": 98.68544600938968}, "11": {"n": 1036, "success_pct": 99.8069498069498}, "12": {"n": 1051, "success_pct": 13.320647002854425}, "13": {"n": 979, "success_pct": 67.21144024514811}, "14": {"n": 1042, "success_pct": 83.78119001919386}, "15": {"n": 1041, "success_pct": 46.20557156580211}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "6e4fead7d1a693f3ccf566247ba036cade5ce1704671a124b8d24ada6ee8c2e1", "geom
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_kinect_n1 0 13407
+F_on_s5 gaussrms_kinect_n1 1000 13407
+F_on_s5 gaussrms_kinect_n1 2000 13407
+F_on_s5 gaussrms_kinect_n1 3000 13407
+F_on_s5 gaussrms_kinect_n1 4000 13407
+F_on_s5 gaussrms_kinect_n1 5000 13407
+F_on_s5 gaussrms_kinect_n1 6000 13407
+F_on_s5 gaussrms_kinect_n1 7000 13407
+F_on_s5 gaussrms_kinect_n1 8000 13407
+F_on_s5 gaussrms_kinect_n1 9000 13407
+F_on_s5 gaussrms_kinect_n1 10000 13407
+F_on_s5 gaussrms_kinect_n1 11000 13407
+F_on_s5 gaussrms_kinect_n1 12000 13407
+F_on_s5 gaussrms_kinect_n1 13000 13407
+{"n": 13407, "mean_mm": 40.116203969383825, "median_mm": 36.28115738166632, "p95_mm": 82.99529919906898, "success_pct": 20.2506153501902, "per_object": {"1": {"n": 1050, "success_pct": 0.0}, "2": {"n": 1031, "success_pct": 18.040737148399614}, "4": {"n": 1020, "success_pct": 1.3725490196078431}, "5": {"n": 1016, "success_pct": 6.889763779527559}, "6": {"n": 1002, "success_pct": 3.792415169660679}, "8": {"n": 1009, "success_pct": 22.001982160555006}, "9": {"n": 1065, "success_pct": 0.28169014084507044}, "10": {"n": 1065, "success_pct": 83.00469483568075}, "11": {"n": 1036, "success_pct": 75.0}, "12": {"n": 1051, "success_pct": 0.8563273073263558}, "13": {"n": 979, "success_pct": 15.832482124616956}, "14": {"n": 1042, "success_pct": 26.67946257197697}, "15": {"n": 1041, "success_pct": 7.588856868395773}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "ac8dffb66e0047e7606e1fa91ad646db08bb8f5e04f0441edabe4d47301b6419", "geometry_che
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 clean_n2 0 13407
+F_on_s5 clean_n2 1000 13407
+F_on_s5 clean_n2 2000 13407
+F_on_s5 clean_n2 3000 13407
+F_on_s5 clean_n2 4000 13407
+F_on_s5 clean_n2 5000 13407
+F_on_s5 clean_n2 6000 13407
+F_on_s5 clean_n2 7000 13407
+F_on_s5 clean_n2 8000 13407
+F_on_s5 clean_n2 9000 13407
+F_on_s5 clean_n2 10000 13407
+F_on_s5 clean_n2 11000 13407
+F_on_s5 clean_n2 12000 13407
+F_on_s5 clean_n2 13000 13407
+{"n": 13407, "mean_mm": 10.393965232070924, "median_mm": 7.377192843755984, "p95_mm": 26.55555959837042, "success_pct": 91.6386962034758, "per_object": {"1": {"n": 1050, "success_pct": 82.38095238095238}, "2": {"n": 1031, "success_pct": 91.46459747817653}, "4": {"n": 1020, "success_pct": 90.88235294117646}, "5": {"n": 1016, "success_pct": 88.18897637795276}, "6": {"n": 1002, "success_pct": 93.31337325349301}, "8": {"n": 1009, "success_pct": 91.47670961347869}, "9": {"n": 1065, "success_pct": 84.88262910798122}, "10": {"n": 1065, "success_pct": 100.0}, "11": {"n": 1036, "success_pct": 99.9034749034749}, "12": {"n": 1051, "success_pct": 90.00951474785919}, "13": {"n": 979, "success_pct": 92.64555669050051}, "14": {"n": 1042, "success_pct": 93.28214971209214}, "15": {"n": 1041, "success_pct": 92.98751200768491}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "1a293cc0d3536681e5fe890e4c241ebdd6dd35ab2c5dca380a6bd43f0ffdf3f7", "geome
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gauss16_n2 0 13407
+F_on_s5 gauss16_n2 1000 13407
+F_on_s5 gauss16_n2 2000 13407
+F_on_s5 gauss16_n2 3000 13407
+F_on_s5 gauss16_n2 4000 13407
+F_on_s5 gauss16_n2 5000 13407
+F_on_s5 gauss16_n2 6000 13407
+F_on_s5 gauss16_n2 7000 13407
+F_on_s5 gauss16_n2 8000 13407
+F_on_s5 gauss16_n2 9000 13407
+F_on_s5 gauss16_n2 10000 13407
+F_on_s5 gauss16_n2 11000 13407
+F_on_s5 gauss16_n2 12000 13407
+F_on_s5 gauss16_n2 13000 13407
+{"n": 13407, "mean_mm": 13.151576535121942, "median_mm": 9.84500694740552, "p95_mm": 31.32497789490733, "success_pct": 80.83836801670769, "per_object": {"1": {"n": 1050, "success_pct": 36.57142857142857}, "2": {"n": 1031, "success_pct": 91.17361784675073}, "4": {"n": 1020, "success_pct": 76.47058823529412}, "5": {"n": 1016, "success_pct": 83.16929133858267}, "6": {"n": 1002, "success_pct": 88.32335329341318}, "8": {"n": 1009, "success_pct": 90.68384539147671}, "9": {"n": 1065, "success_pct": 54.74178403755868}, "10": {"n": 1065, "success_pct": 100.0}, "11": {"n": 1036, "success_pct": 99.9034749034749}, "12": {"n": 1051, "success_pct": 55.85156993339676}, "13": {"n": 979, "success_pct": 92.64555669050051}, "14": {"n": 1042, "success_pct": 92.51439539347409}, "15": {"n": 1041, "success_pct": 91.06628242074927}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "22a5a83190dc352a110145cbb2d98e112a03dd907bceb4ad9f0225d8e5cffdaf", "geome
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_phoxi_n2 0 13407
+F_on_s5 gaussrms_phoxi_n2 1000 13407
+F_on_s5 gaussrms_phoxi_n2 2000 13407
+F_on_s5 gaussrms_phoxi_n2 3000 13407
+F_on_s5 gaussrms_phoxi_n2 4000 13407
+F_on_s5 gaussrms_phoxi_n2 5000 13407
+F_on_s5 gaussrms_phoxi_n2 6000 13407
+F_on_s5 gaussrms_phoxi_n2 7000 13407
+F_on_s5 gaussrms_phoxi_n2 8000 13407
+F_on_s5 gaussrms_phoxi_n2 9000 13407
+F_on_s5 gaussrms_phoxi_n2 10000 13407
+F_on_s5 gaussrms_phoxi_n2 11000 13407
+F_on_s5 gaussrms_phoxi_n2 12000 13407
+F_on_s5 gaussrms_phoxi_n2 13000 13407
+{"n": 13407, "mean_mm": 24.547130506435767, "median_mm": 19.83753902692514, "p95_mm": 62.70678643681611, "success_pct": 49.891847542328634, "per_object": {"1": {"n": 1050, "success_pct": 1.9047619047619049}, "2": {"n": 1031, "success_pct": 77.10960232783705}, "4": {"n": 1020, "success_pct": 11.76470588235294}, "5": {"n": 1016, "success_pct": 35.33464566929133}, "6": {"n": 1002, "success_pct": 28.443113772455092}, "8": {"n": 1009, "success_pct": 77.7998017839445}, "9": {"n": 1065, "success_pct": 5.539906103286385}, "10": {"n": 1065, "success_pct": 99.34272300469483}, "11": {"n": 1036, "success_pct": 99.5173745173745}, "12": {"n": 1051, "success_pct": 13.986679352997145}, "13": {"n": 979, "success_pct": 67.926455566905}, "14": {"n": 1042, "success_pct": 83.20537428023033}, "15": {"n": 1041, "success_pct": 47.83861671469741}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "928f72044b3a403c305721e6b91f3a6d6b490db947703d781ee386d1841
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_kinect_n2 0 13407
+F_on_s5 gaussrms_kinect_n2 1000 13407
+F_on_s5 gaussrms_kinect_n2 2000 13407
+F_on_s5 gaussrms_kinect_n2 3000 13407
+F_on_s5 gaussrms_kinect_n2 4000 13407
+F_on_s5 gaussrms_kinect_n2 5000 13407
+F_on_s5 gaussrms_kinect_n2 6000 13407
+F_on_s5 gaussrms_kinect_n2 7000 13407
+F_on_s5 gaussrms_kinect_n2 8000 13407
+F_on_s5 gaussrms_kinect_n2 9000 13407
+F_on_s5 gaussrms_kinect_n2 10000 13407
+F_on_s5 gaussrms_kinect_n2 11000 13407
+F_on_s5 gaussrms_kinect_n2 12000 13407
+F_on_s5 gaussrms_kinect_n2 13000 13407
+{"n": 13407, "mean_mm": 40.285595331923346, "median_mm": 36.44253481551902, "p95_mm": 83.4043970290062, "success_pct": 20.295368091295593, "per_object": {"1": {"n": 1050, "success_pct": 0.2857142857142857}, "2": {"n": 1031, "success_pct": 18.913676042677015}, "4": {"n": 1020, "success_pct": 1.4705882352941175}, "5": {"n": 1016, "success_pct": 7.283464566929133}, "6": {"n": 1002, "success_pct": 2.694610778443114}, "8": {"n": 1009, "success_pct": 21.010901883052526}, "9": {"n": 1065, "success_pct": 0.5633802816901409}, "10": {"n": 1065, "success_pct": 79.6244131455399}, "11": {"n": 1036, "success_pct": 75.2895752895753}, "12": {"n": 1051, "success_pct": 1.3320647002854424}, "13": {"n": 979, "success_pct": 17.262512768130744}, "14": {"n": 1042, "success_pct": 27.927063339731284}, "15": {"n": 1041, "success_pct": 8.357348703170029}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "54e3fa3f32648244eb8b27958c55bc5e4fa37960503ec1a59e1f1
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 clean_n3 0 13407
+F_on_s5 clean_n3 1000 13407
+F_on_s5 clean_n3 2000 13407
+F_on_s5 clean_n3 3000 13407
+F_on_s5 clean_n3 4000 13407
+F_on_s5 clean_n3 5000 13407
+F_on_s5 clean_n3 6000 13407
+F_on_s5 clean_n3 7000 13407
+F_on_s5 clean_n3 8000 13407
+F_on_s5 clean_n3 9000 13407
+F_on_s5 clean_n3 10000 13407
+F_on_s5 clean_n3 11000 13407
+F_on_s5 clean_n3 12000 13407
+F_on_s5 clean_n3 13000 13407
+{"n": 13407, "mean_mm": 10.331775345919558, "median_mm": 7.363527981246292, "p95_mm": 27.051946090319646, "success_pct": 91.65361378384425, "per_object": {"1": {"n": 1050, "success_pct": 82.57142857142857}, "2": {"n": 1031, "success_pct": 91.36760426770127}, "4": {"n": 1020, "success_pct": 90.98039215686275}, "5": {"n": 1016, "success_pct": 87.10629921259843}, "6": {"n": 1002, "success_pct": 93.21357285429141}, "8": {"n": 1009, "success_pct": 91.0802775024777}, "9": {"n": 1065, "success_pct": 85.44600938967136}, "10": {"n": 1065, "success_pct": 100.0}, "11": {"n": 1036, "success_pct": 100.0}, "12": {"n": 1051, "success_pct": 89.81921979067555}, "13": {"n": 979, "success_pct": 92.84984678243106}, "14": {"n": 1042, "success_pct": 93.09021113243762}, "15": {"n": 1041, "success_pct": 94.04418828049953}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "b794064f666306217c898be7c0583b6de55dc85987f63053dd64c50e8908c3bc", "geometry_check"
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gauss16_n3 0 13407
+F_on_s5 gauss16_n3 1000 13407
+F_on_s5 gauss16_n3 2000 13407
+F_on_s5 gauss16_n3 3000 13407
+F_on_s5 gauss16_n3 4000 13407
+F_on_s5 gauss16_n3 5000 13407
+F_on_s5 gauss16_n3 6000 13407
+F_on_s5 gauss16_n3 7000 13407
+F_on_s5 gauss16_n3 8000 13407
+F_on_s5 gauss16_n3 9000 13407
+F_on_s5 gauss16_n3 10000 13407
+F_on_s5 gauss16_n3 11000 13407
+F_on_s5 gauss16_n3 12000 13407
+F_on_s5 gauss16_n3 13000 13407
+{"n": 13407, "mean_mm": 13.114937849893112, "median_mm": 9.814007766217067, "p95_mm": 31.53600149816217, "success_pct": 80.98754382039233, "per_object": {"1": {"n": 1050, "success_pct": 35.904761904761905}, "2": {"n": 1031, "success_pct": 91.46459747817653}, "4": {"n": 1020, "success_pct": 76.76470588235294}, "5": {"n": 1016, "success_pct": 84.74409448818898}, "6": {"n": 1002, "success_pct": 89.02195608782435}, "8": {"n": 1009, "success_pct": 90.38652130822597}, "9": {"n": 1065, "success_pct": 55.96244131455399}, "10": {"n": 1065, "success_pct": 100.0}, "11": {"n": 1036, "success_pct": 100.0}, "12": {"n": 1051, "success_pct": 55.94671741198858}, "13": {"n": 979, "success_pct": 90.70480081716038}, "14": {"n": 1042, "success_pct": 92.51439539347409}, "15": {"n": 1041, "success_pct": 91.5465898174832}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "fb717d4864cdc104e031d60a196fdb22fe8bf59f93299c5588aeca701374008e", "geometry_check"
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_phoxi_n3 0 13407
+F_on_s5 gaussrms_phoxi_n3 1000 13407
+F_on_s5 gaussrms_phoxi_n3 2000 13407
+F_on_s5 gaussrms_phoxi_n3 3000 13407
+F_on_s5 gaussrms_phoxi_n3 4000 13407
+F_on_s5 gaussrms_phoxi_n3 5000 13407
+F_on_s5 gaussrms_phoxi_n3 6000 13407
+F_on_s5 gaussrms_phoxi_n3 7000 13407
+F_on_s5 gaussrms_phoxi_n3 8000 13407
+F_on_s5 gaussrms_phoxi_n3 9000 13407
+F_on_s5 gaussrms_phoxi_n3 10000 13407
+F_on_s5 gaussrms_phoxi_n3 11000 13407
+F_on_s5 gaussrms_phoxi_n3 12000 13407
+F_on_s5 gaussrms_phoxi_n3 13000 13407
+{"n": 13407, "mean_mm": 24.57553092047514, "median_mm": 19.774826795428513, "p95_mm": 62.6793616026193, "success_pct": 50.05594092638174, "per_object": {"1": {"n": 1050, "success_pct": 1.7142857142857144}, "2": {"n": 1031, "success_pct": 77.98254122211445}, "4": {"n": 1020, "success_pct": 14.607843137254903}, "5": {"n": 1016, "success_pct": 36.51574803149607}, "6": {"n": 1002, "success_pct": 27.14570858283433}, "8": {"n": 1009, "success_pct": 77.40336967294351}, "9": {"n": 1065, "success_pct": 5.539906103286385}, "10": {"n": 1065, "success_pct": 99.34272300469483}, "11": {"n": 1036, "success_pct": 99.42084942084942}, "12": {"n": 1051, "success_pct": 13.986679352997145}, "13": {"n": 979, "success_pct": 66.39427987742594}, "14": {"n": 1042, "success_pct": 83.6852207293666}, "15": {"n": 1041, "success_pct": 48.03073967339097}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "fd1bffa4a12e0668d041fa1b81e0f1d3e55d7cf9ace7992e2d41de50df
+Object 1 buffer loaded
+Object 2 buffer loaded
+Object 4 buffer loaded
+Object 5 buffer loaded
+Object 6 buffer loaded
+Object 8 buffer loaded
+Object 9 buffer loaded
+Object 10 buffer loaded
+Object 11 buffer loaded
+Object 12 buffer loaded
+Object 13 buffer loaded
+Object 14 buffer loaded
+Object 15 buffer loaded
+/data/pcpe_f/code/lib/pspnet.py:10: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/data/pcpe_f/code/lib/pspnet.py:29: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  priors = [F.upsample(input=stage(feats), size=(h, w), mode='bilinear') for stage in self.stages] + [feats]
+/home/user/miniconda3/envs/ml/lib/python3.11/site-packages/torch/nn/modules/module.py:1779: UserWarning: Implicit dimension choice for log_softmax has been deprecated. Change the call to include dim=X as an argument.
+  return self._call_impl(*args, **kwargs)
+F_on_s5 gaussrms_kinect_n3 0 13407
+F_on_s5 gaussrms_kinect_n3 1000 13407
+F_on_s5 gaussrms_kinect_n3 2000 13407
+F_on_s5 gaussrms_kinect_n3 3000 13407
+F_on_s5 gaussrms_kinect_n3 4000 13407
+F_on_s5 gaussrms_kinect_n3 5000 13407
+F_on_s5 gaussrms_kinect_n3 6000 13407
+F_on_s5 gaussrms_kinect_n3 7000 13407
+F_on_s5 gaussrms_kinect_n3 8000 13407
+F_on_s5 gaussrms_kinect_n3 9000 13407
+F_on_s5 gaussrms_kinect_n3 10000 13407
+F_on_s5 gaussrms_kinect_n3 11000 13407
+F_on_s5 gaussrms_kinect_n3 12000 13407
+F_on_s5 gaussrms_kinect_n3 13000 13407
+{"n": 13407, "mean_mm": 40.23090557331314, "median_mm": 36.280902489190545, "p95_mm": 83.39498334243801, "success_pct": 20.54150816737525, "per_object": {"1": {"n": 1050, "success_pct": 0.2857142857142857}, "2": {"n": 1031, "success_pct": 19.01066925315228}, "4": {"n": 1020, "success_pct": 1.5686274509803921}, "5": {"n": 1016, "success_pct": 7.578740157480316}, "6": {"n": 1002, "success_pct": 3.6926147704590817}, "8": {"n": 1009, "success_pct": 20.812685827552034}, "9": {"n": 1065, "success_pct": 1.0328638497652582}, "10": {"n": 1065, "success_pct": 80.75117370892019}, "11": {"n": 1036, "success_pct": 75.0965250965251}, "12": {"n": 1051, "success_pct": 1.4272121788772598}, "13": {"n": 979, "success_pct": 18.38610827374872}, "14": {"n": 1042, "success_pct": 27.543186180422264}, "15": {"n": 1041, "success_pct": 8.069164265129682}}, "checkpoint_sha256": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8", "data_sha256": "aebbfbcad8d753054d3e4ac93b450761c3ab6f6dd7aebf5845487

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "perframe_C3": 570,
+    "perframe_H7_H9": 630,
+    "perframe_LMO": 50
+  },
+  "frame_records": 16160000,
+  "max_H7_H9_aggregate_difference_pp": 0.0,
+  "issues": [],
+  "scope": "Reaggregates saved error_m, not raw pose geometry or fresh inference."
+}

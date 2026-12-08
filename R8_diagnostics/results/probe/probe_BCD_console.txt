@@ -1,0 +1,37 @@
+H7_on_s1 {'conv1_t': 0.663, 'conv2_t': 0.543, 'conv3_t': 0.102, 'offset_within_frame_sd_mm_median': 60.385}
+H7_on_s2 {'conv1_t': 1.0, 'conv2_t': 0.695, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H7_on_s3 {'conv1_t': 1.0, 'conv2_t': 0.727, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H7_on_s4 {'conv1_t': 0.641, 'conv2_t': 0.629, 'conv3_t': 0.188, 'offset_within_frame_sd_mm_median': 60.509}
+H7_on_s5 {'conv1_t': 0.584, 'conv2_t': 0.488, 'conv3_t': 0.195, 'offset_within_frame_sd_mm_median': 59.875}
+H7_off_s1 {'conv1_t': 0.428, 'conv2_t': 0.309, 'conv3_t': 0.688, 'offset_within_frame_sd_mm_median': 59.827}
+H7_off_s2 {'conv1_t': 0.389, 'conv2_t': 0.395, 'conv3_t': 0.469, 'offset_within_frame_sd_mm_median': 60.354}
+H7_off_s3 {'conv1_t': 0.609, 'conv2_t': 0.672, 'conv3_t': 0.258, 'offset_within_frame_sd_mm_median': 59.907}
+H7_off_s4 {'conv1_t': 0.577, 'conv2_t': 0.691, 'conv3_t': 0.148, 'offset_within_frame_sd_mm_median': 60.213}
+H7_off_s5 {'conv1_t': 0.705, 'conv2_t': 0.617, 'conv3_t': 0.312, 'offset_within_frame_sd_mm_median': 58.804}
+H7_rr_s1 {'conv1_t': 0.788, 'conv2_t': 0.578, 'conv3_t': 0.086, 'offset_within_frame_sd_mm_median': 60.662}
+H7_rr_s2 {'conv1_t': 1.0, 'conv2_t': 0.773, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H7_rr_s3 {'conv1_t': 0.958, 'conv2_t': 0.66, 'conv3_t': 0.039, 'offset_within_frame_sd_mm_median': 44.136}
+H7_rr_s4 {'conv1_t': 0.706, 'conv2_t': 0.605, 'conv3_t': 0.141, 'offset_within_frame_sd_mm_median': 60.607}
+H7_rr_s5 {'conv1_t': 0.58, 'conv2_t': 0.449, 'conv3_t': 0.273, 'offset_within_frame_sd_mm_median': 59.927}
+H7_lb_s1 {'conv1_t': 0.666, 'conv2_t': 0.316, 'conv3_t': 0.289, 'offset_within_frame_sd_mm_median': 60.074}
+H7_lb_s2 {'conv1_t': 0.669, 'conv2_t': 0.492, 'conv3_t': 0.297, 'offset_within_frame_sd_mm_median': 59.704}
+H7_lb_s3 {'conv1_t': 0.998, 'conv2_t': 0.777, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H7_lb_s4 {'conv1_t': 0.995, 'conv2_t': 0.734, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H7_lb_s5 {'conv1_t': 0.705, 'conv2_t': 0.551, 'conv3_t': 0.195, 'offset_within_frame_sd_mm_median': 59.021}
+H9_co_s1 {'conv1_t': 0.775, 'conv2_t': 0.625, 'conv3_t': 0.188, 'offset_within_frame_sd_mm_median': 60.125}
+H9_co_s2 {'conv1_t': 1.0, 'conv2_t': 0.719, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H9_co_s3 {'conv1_t': 0.95, 'conv2_t': 0.641, 'conv3_t': 0.023, 'offset_within_frame_sd_mm_median': 35.19}
+H9_co_s4 {'conv1_t': 0.395, 'conv2_t': 0.477, 'conv3_t': 0.43, 'offset_within_frame_sd_mm_median': 60.011}
+H9_co_s5 {'conv1_t': 0.998, 'conv2_t': 0.664, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H10_on_s1 {'conv1_t': 0.727, 'conv2_t': 0.578, 'conv3_t': 0.133, 'offset_within_frame_sd_mm_median': 60.469}
+H10_on_s2 {'conv1_t': 1.0, 'conv2_t': 0.832, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H10_on_s3 {'conv1_t': 0.855, 'conv2_t': 0.715, 'conv3_t': 0.07, 'offset_within_frame_sd_mm_median': 60.078}
+H10_on_s4 {'conv1_t': 0.906, 'conv2_t': 0.523, 'conv3_t': 0.016, 'offset_within_frame_sd_mm_median': 45.21}
+H10_on_s5 {'conv1_t': 0.759, 'conv2_t': 0.609, 'conv3_t': 0.172, 'offset_within_frame_sd_mm_median': 60.029}
+H10_off_s1 {'conv1_t': 1.0, 'conv2_t': 0.75, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H10_off_s2 {'conv1_t': 0.998, 'conv2_t': 0.797, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H10_off_s3 {'conv1_t': 1.0, 'conv2_t': 0.734, 'conv3_t': 0.0, 'offset_within_frame_sd_mm_median': 0.0}
+H10_off_s4 {'conv1_t': 0.781, 'conv2_t': 0.73, 'conv3_t': 0.133, 'offset_within_frame_sd_mm_median': 59.32}
+H10_off_s5 {'conv1_t': 0.697, 'conv2_t': 0.609, 'conv3_t': 0.148, 'offset_within_frame_sd_mm_median': 59.692}
+
+[exited with code 0]

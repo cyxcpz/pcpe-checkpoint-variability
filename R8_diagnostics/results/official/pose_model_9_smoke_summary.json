@@ -1,0 +1,33 @@
+{
+ "checkpoint": "pose_model_9_0.01310166542980859.pth",
+ "sha256": "789f09949abe244b24f31a5824c3f8cc72f8cbdfafee2be1c20145d36b221ba3",
+ "frames": 30,
+ "share_conf_exact_1": 0.0,
+ "share_conf_ge_099": 99.98,
+ "frames_any_exact_1": 0.0,
+ "frames_max_tied": 13.333333333333334,
+ "median_tie_count": 1.0,
+ "median_tie_count_tied_frames": 2.0,
+ "frames_all500_tied": 0.0,
+ "median_max_conf": 0.9999597668647766,
+ "median_conf": 0.9998701810836792,
+ "success_selected": 86.66666666666667,
+ "success_logit_argmax": 86.66666666666667,
+ "success_random_tie": 86.66666666666667,
+ "success_random_point": 86.07333333333334,
+ "success_oracle": 90.0,
+ "mean_sel_err_mm": 8.480776101350784,
+ "median_hyp_iqr_mm": 0.5936722154729068,
+ "per_object": {
+  "1": {
+   "n": 30,
+   "success": 86.66666666666667,
+   "frames_max_tied": 13.333333333333334,
+   "share_exact1": 0.0
+  }
+ },
+ "torch": "2.0.1+cu118",
+ "gpu": "NVIDIA GeForce RTX 4070 Ti",
+ "elapsed_s": 5.3502795696258545,
+ "protocol": "official test mode with GT masks and GT obj_bb, all test.txt frames (stride removed), 500 points, per-frame seed 271130+index; estimator only, no refiner; FP32 native"
+}

@@ -1,0 +1,121 @@
+export PYTHONPATH=$PWD:$PYTHONPATH
+export CUDA_LAUNCH_BLOCKING=1
+python tools/train.py --dataset linemod --dataset_root /home/dfg/workspace/10.15/1DenseFusion/datasets/linemod/Linemod_preprocessed \
+  --batch_size 4 --workers 6 --lr 1e-4 --nepoch 100 --iteration 2 --noise_trans 0.03
+
+export PYTHONPATH=$PWD:$PYTHONPATH
+export CUDA_LAUNCH_BLOCKING=1
+python tools/train.py --dataset ycb --dataset_root /media/dfg/Y560_1TB/YCB_Video_DenseFusion_preprocessed/YCB_Video_Dataset \
+  --batch_size 4 --workers 6 --lr 1e-4 --nepoch 100 --iteration 2 --noise_trans 0.03
+
+
+
+测评：
+PYTHONPATH=. python tools/eval_linemod.py \
+  --dataset_root /home/dfg/workspace/10.15/1DenseFusion/datasets/linemod/Linemod_preprocessed \
+  --model /home/dfg/workspace/giao/Densefusion+gcte/trained_models/linemod/ckpt_best.pth \
+  --out_dir experiments/eval_result/linemod \
+  --num_objects 13 --num_points 500 --test_stride 1 --device cuda
+
+pose_model_30_0.009609.pth
+
+
+
+PYTHONPATH=. python tools/eval_linemod.py \
+  --dataset_root /home/dfg/workspace/10.15/1DenseFusion/datasets/linemod/Linemod_preprocessed \
+  --model /home/dfg/workspace/10.20/Densefusion/trained_models/linemod/pose_model_current.pth
+  --out_dir experiments/eval_result/linemod \
+  --num_objects 13 --num_points 500 --test_stride 1 --device cuda
+
+
+
+第一次训练的结果：
+[METRIC | match-train] Avg dis: 0.009968
+[STATS] mean=0.009968 median=0.008113 p95=0.020507 trimmed@95=0.008412
+[SUCCESS|0.1d] overall = 93.76% (12571/13407)
+  - obj 01: 89.62% (941/1050)  thr=0.0102 m
+  - obj 02: 96.61% (996/1031)  thr=0.0248 m
+  - obj 04: 89.12% (909/1020)  thr=0.0172 m
+  - obj 05: 90.45% (919/1016)  thr=0.0201 m
+  - obj 06: 96.31% (965/1002)  thr=0.0155 m
+  - obj 08: 90.39% (912/1009)  thr=0.0261 m
+  - obj 09: 87.32% (930/1065)  thr=0.0109 m
+  - obj 10: 100.00% (1065/1065)  thr=0.0165 m
+  - obj 11: 100.00% (1036/1036)  thr=0.0176 m
+  - obj 12: 91.34% (960/1051)  thr=0.0146 m
+  - obj 13: 97.45% (954/979)  thr=0.0278 m
+  - obj 14: 96.35% (1004/1042)  thr=0.0283 m
+  - obj 15: 94.14% (980/1041)  thr=0.0212 m
+[INFO] elapsed: 224.3s
+
+
+DenseFusion（per-pixel，不带 refine）：
+
+mean = 86.2%
+
+DenseFusion ref.（带 refine）：
+
+mean = 94.3%
+
+
+第二次训练的结果：
+[METRIC | match-train] Avg dis: 0.009959
+[STATS] mean=0.009959 median=0.008148 p95=0.021056 trimmed@95=0.008645
+[SUCCESS|0.1d] overall = 94.27% (12639/13407)
+  - obj 01: 93.14% (978/1050)  thr=0.0102 m
+  - obj 02: 96.22% (992/1031)  thr=0.0248 m
+  - obj 04: 91.37% (932/1020)  thr=0.0172 m
+  - obj 05: 95.77% (973/1016)  thr=0.0201 m
+  - obj 06: 95.71% (959/1002)  thr=0.0155 m
+  - obj 08: 89.00% (898/1009)  thr=0.0261 m
+  - obj 09: 88.73% (945/1065)  thr=0.0109 m
+  - obj 10: 99.91% (1064/1065)  thr=0.0165 m
+  - obj 11: 100.00% (1036/1036)  thr=0.0176 m
+  - obj 12: 89.25% (938/1051)  thr=0.0146 m
+  - obj 13: 95.10% (931/979)  thr=0.0278 m
+  - obj 14: 96.26% (1003/1042)  thr=0.0283 m
+  - obj 15: 95.10% (990/1041)  thr=0.0212 m
+[INFO] elapsed: 630.5s
+
+
+第三次训练的结果
+[METRIC | match-train] Avg dis: 0.009575
+[STATS] mean=0.009575 median=0.007857 p95=0.019747 trimmed@95=0.008207
+[SUCCESS|0.1d] overall = 94.71% (12698/13407)
+  - obj 01: 90.38% (949/1050)  thr=0.0102 m
+  - obj 02: 98.25% (1013/1031)  thr=0.0248 m
+  - obj 04: 93.63% (955/1020)  thr=0.0172 m
+  - obj 05: 92.81% (943/1016)  thr=0.0201 m
+  - obj 06: 95.91% (961/1002)  thr=0.0155 m
+  - obj 08: 91.87% (927/1009)  thr=0.0261 m
+  - obj 09: 90.14% (960/1065)  thr=0.0109 m
+  - obj 10: 100.00% (1065/1065)  thr=0.0165 m
+  - obj 11: 100.00% (1036/1036)  thr=0.0176 m
+  - obj 12: 90.58% (952/1051)  thr=0.0146 m
+  - obj 13: 96.94% (949/979)  thr=0.0278 m
+  - obj 14: 97.50% (1016/1042)  thr=0.0283 m
+  - obj 15: 93.37% (972/1041)  thr=0.0212 m
+[INFO] elapsed: 306.5s
+
+
+第四次结果
+[METRIC | match-train] Avg dis: 0.009885
+[STATS] mean=0.009885 median=0.007338 p95=0.022853 trimmed@95=0.008096
+[SUCCESS|0.1d] overall = 93.09% (12481/13407)
+  - obj 01: 88.19% (926/1050)  thr=0.0102 m
+  - obj 02: 94.57% (975/1031)  thr=0.0248 m
+  - obj 04: 92.25% (941/1020)  thr=0.0172 m
+  - obj 05: 89.86% (913/1016)  thr=0.0201 m
+  - obj 06: 94.81% (950/1002)  thr=0.0155 m
+  - obj 08: 89.00% (898/1009)  thr=0.0261 m
+  - obj 09: 87.70% (934/1065)  thr=0.0109 m
+  - obj 10: 100.00% (1065/1065)  thr=0.0165 m
+  - obj 11: 100.00% (1036/1036)  thr=0.0176 m
+  - obj 12: 90.58% (952/1051)  thr=0.0146 m
+  - obj 13: 94.08% (921/979)  thr=0.0278 m
+  - obj 14: 96.45% (1005/1042)  thr=0.0283 m
+  - obj 15: 92.70% (965/1041)  thr=0.0212 m
+[INFO] elapsed: 298.3s
+
+[DONE] per-frame dis -> experiments/eval_result/linemod/eval_detail_match_train.jsonl
+[DONE] summary       -> experiments/eval_result/linemod/eval_summary_match_train.json

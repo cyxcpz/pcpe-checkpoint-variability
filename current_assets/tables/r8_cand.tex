@@ -1,0 +1,12 @@
+\begin{tabular}{lccccccccccccc}\toprule
+ & \multicolumn{2}{c}{Oracle $S$ (\%)} & \multicolumn{4}{c}{Counterfactual oracle at 16\,mm (\%)} & \multicolumn{2}{c}{Transl.\ bias (mm)} & \multicolumn{2}{c}{Transl.\ spread (mm)} & \multicolumn{2}{c}{Rot.\ bias ($^\circ$)} & Offset SD\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}
+Model & clean & 16\,mm & clean out.\,+\,$\delta\mathbf{p}$ & noisy rot.\ only & iso.\ jitter & centroid shift & clean & 16\,mm & clean & 16\,mm & clean & 16\,mm & (mm)\\\midrule
+ON 2 & 78.2 & 90.6 & 91.5 & 76.0 & 91.3 & 78.3 & 16.3 & 16.4 & 63.2 & 65.2 & 8.9 & 9.8 & 0.0\\
+ON 3 & 78.1 & 92.2 & 92.0 & 76.6 & 91.9 & 78.3 & 16.3 & 16.4 & 63.2 & 65.2 & 9.2 & 9.8 & 0.0\\
+OFF 5 & 69.9 & 85.8 & 84.6 & 70.6 & 85.0 & 69.9 & 16.1 & 16.1 & 63.2 & 65.2 & 12.1 & 12.1 & 0.0\\
+ON 1 & 96.8 & 95.2 & 97.2 & 95.1 & 97.1 & 96.8 & 4.1 & 4.4 & 1.8 & 2.5 & 6.4 & 8.6 & 63.6\\
+ON 4 & 97.7 & 95.5 & 98.0 & 95.5 & 98.0 & 97.7 & 3.9 & 4.4 & 2.4 & 3.1 & 6.4 & 8.9 & 63.9\\
+OFF 1 & 95.9 & 96.1 & 96.2 & 96.0 & 96.1 & 95.9 & 4.4 & 4.6 & 4.4 & 6.3 & 8.3 & 8.3 & 63.3\\
+OFF 2 & 95.1 & 95.3 & 95.5 & 95.2 & 95.5 & 95.1 & 4.6 & 4.7 & 4.0 & 5.4 & 8.7 & 8.7 & 63.7\\
+\bottomrule\end{tabular}

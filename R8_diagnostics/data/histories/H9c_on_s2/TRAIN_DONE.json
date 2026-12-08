@@ -1,0 +1,12 @@
+{
+  "continued_from": "H7_on_s2",
+  "lr_continuation": 1e-05,
+  "run": "H9c_on_s2",
+  "seed": 6302,
+  "on": 1,
+  "epochs": 180,
+  "split_sha256": "b412aed58c721c03f7027625acb5224ae7ed7608e0ea8cfcbf6ffc7dd8b92ecd",
+  "best_sha256": "fa5b71512309f210e51b6ead6fc668db763eb98c66a130302b0a8f319baa68a9",
+  "final_sha256": "fe5ca12df528e02df109a943ed6c1a5f4c49ad149250e378341c90653ed3c2cf",
+  "test_used_for_selection": false
+}

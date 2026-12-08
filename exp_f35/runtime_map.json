@@ -1,0 +1,310 @@
+{
+ "files": {
+  "code/aggregate_alpha_sweep.py": {
+   "from": "cohort_F/code/aggregate_alpha_sweep.py",
+   "md5": "8ef2d66181757771a0c7779af6f3610e"
+  },
+  "code/datasets/__init__.py": null,
+  "code/datasets/linemod/__init__.py": null,
+  "code/datasets/linemod/dataset.py": {
+   "from": "cohort_F/code/datasets/linemod/dataset.py",
+   "md5": "261c3970f74505ce52b38a460705fc12"
+  },
+  "code/datasets/ycb/dataset.py": {
+   "from": "cohort_F/code/datasets/ycb/dataset.py",
+   "md5": "e0c72dbd76af53660ded2a5da965dc85"
+  },
+  "code/lib/extractors.py": {
+   "from": "cohort_F/code/lib/extractors.py",
+   "md5": "fd797d14ebee993492eb5fc48c7aca52"
+  },
+  "code/lib/fusion/__init__.py": {
+   "from": "cohort_F/code/lib/fusion/_init_.py",
+   "md5": "6c1c215c45331d4fea3f69dac20f5c8a"
+  },
+  "code/lib/fusion/_init_.py": {
+   "from": "cohort_F/code/lib/fusion/_init_.py",
+   "md5": "6c1c215c45331d4fea3f69dac20f5c8a"
+  },
+  "code/lib/fusion/gcte_lite.py": {
+   "from": "cohort_F/code/lib/fusion/gcte_lite.py",
+   "md5": "b0f4eddf2bedc862ccd5550a68dbc9a1"
+  },
+  "code/lib/fusion/te_fusion.py": {
+   "from": "cohort_F/code/lib/fusion/te_fusion.py",
+   "md5": "2e35183704466b9d7b81f29859d10a95"
+  },
+  "code/lib/fusion/test_tefusion.py": {
+   "from": "cohort_F/code/lib/fusion/test_tefusion.py",
+   "md5": "c80d86b3f7eb26534f02fbfd4d00c81d"
+  },
+  "code/lib/knn/__init__.py": {
+   "from": "cohort_F/code/lib/knn/__init__.py",
+   "md5": "606571f099f48bcf1de57a62c9c78213"
+  },
+  "code/lib/knn/build_ffi.py": {
+   "from": "cohort_F/code/lib/knn/build_ffi.py",
+   "md5": "c1b9d388b98223e0b84f1f5a46d1c48b"
+  },
+  "code/lib/knn/fallback.py": {
+   "from": "cohort_F/code/lib/knn/fallback.py",
+   "md5": "1e0ac3d74d36d3b30e7dd552392151de"
+  },
+  "code/lib/knn/knn_pytorch/__init__.py": {
+   "from": "cohort_F/code/lib/knn/knn_pytorch/__init__.py",
+   "md5": "6739ffa827d3b24c371c8721a8824134"
+  },
+  "code/lib/loss.py": {
+   "from": "cohort_F/code/lib/loss.py",
+   "md5": "5656286cc05f5a79db9b69b59f369cd9"
+  },
+  "code/lib/loss_refiner.py": {
+   "from": "cohort_F/code/lib/loss_refiner.py",
+   "md5": "787db6ccae0962c5ca30b189c0754c56"
+  },
+  "code/lib/network.py": {
+   "from": "cohort_F/code/lib/network.py",
+   "md5": "3fe59ac7e9da3f3fda688b01e8af44c0"
+  },
+  "code/lib/pspnet.py": {
+   "from": "cohort_F/code/lib/pspnet.py",
+   "md5": "84e9ea6a876e716bd9eedc7044720905"
+  },
+  "code/lib/transformations.py": {
+   "from": "cohort_F/code/lib/transformations.py",
+   "md5": "2db8e5bb7c593a43dba47106e19edeef"
+  },
+  "code/lib/utils.py": {
+   "from": "cohort_F/code/lib/utils.py",
+   "md5": "bcfd8581f21b4eaeff5df3a63837ea96"
+  },
+  "code/tools/_init_paths.py": {
+   "from": "cohort_F/code/tools/_init_paths.py",
+   "md5": "a380926246b158a827cb10547d7c1972"
+  },
+  "code/tools/adapt_linemod_preproc.py": {
+   "from": "cohort_F/code/tools/adapt_linemod_preproc.py",
+   "md5": "46b5ff8f4ef7ce0ffb7e52ec19d7834a"
+  },
+  "code/tools/eval_linemod.py": {
+   "from": "cohort_F/scripts/eval_linemod.py",
+   "md5": "94f0732a25d08641aa383117862c2c20"
+  },
+  "code/tools/eval_linemod_noise_sweep.py": {
+   "from": "cohort_F/code/tools/eval_linemod_noise_sweep.py",
+   "md5": "91b67fa894d96e94df14a020ae528dae"
+  },
+  "code/tools/eval_ycb.py": {
+   "from": "cohort_F/code/tools/eval_ycb.py",
+   "md5": "1a7ef64efe7ae4a85cf8d1c9327fba6d"
+  },
+  "code/tools/eval_ycb_perframe.py": {
+   "from": "cohort_F/code/tools/eval_ycb_perframe.py",
+   "md5": "1bd8823efc34f09889ec421aebd6dc8b"
+  },
+  "code/tools/extract_curve.py": {
+   "from": "cohort_F/code/tools/extract_curve.py",
+   "md5": "36dd259653c2d6634b08b437cead2d1a"
+  },
+  "code/tools/p2_attention_vis.py": {
+   "from": "cohort_F/code/tools/p2_attention_vis.py",
+   "md5": "187e354b46c83ccc667cb807ee6f4819"
+  },
+  "code/tools/p2_benchmark.py": {
+   "from": "cohort_F/code/tools/p2_benchmark.py",
+   "md5": "9aaac5e170c9b844c043bf1cd4e0c90b"
+  },
+  "code/tools/plot_noise_curve.py": {
+   "from": "cohort_F/code/tools/plot_noise_curve.py",
+   "md5": "8b2ed26e5a681193f7c18692c7d49df0"
+  },
+  "code/tools/plot_stage1_curves.py": {
+   "from": "cohort_F/code/tools/plot_stage1_curves.py",
+   "md5": "e30f58694f6aad57070b2b1ee7f242e8"
+  },
+  "code/tools/plot_stage1_curves_focus.py": {
+   "from": "cohort_F/code/tools/plot_stage1_curves_focus.py",
+   "md5": "00ba3df5bfbd22b7ed2eebd8cfb413aa"
+  },
+  "code/tools/train.py": {
+   "from": "cohort_F/code/tools/train.py",
+   "md5": "71d06b25cad5d695d8ecab6db6044bef"
+  },
+  "code/tools/train_v2.py": {
+   "from": "cohort_F/scripts/train_v2.py",
+   "md5": "d56551529603cb123965d7f026aee05a"
+  },
+  "code/tools/train（copy）.py": {
+   "from": "cohort_F/code/tools/train（copy）.py",
+   "md5": "728ac313381e2f8de7770c5b73935725"
+  },
+  "code/vanilla_segmentation/data_controller.py": {
+   "from": "cohort_F/code/vanilla_segmentation/data_controller.py",
+   "md5": "6e960d1f30602ce21725d61da321a2ce"
+  },
+  "code/vanilla_segmentation/loss.py": {
+   "from": "cohort_F/code/vanilla_segmentation/loss.py",
+   "md5": "309dc31e502a47f32e5c0c3b6e5199de"
+  },
+  "code/vanilla_segmentation/segnet.py": {
+   "from": "cohort_F/code/vanilla_segmentation/segnet.py",
+   "md5": "892946d6b0c93dd56bc4fed45d8b74a9"
+  },
+  "code/vanilla_segmentation/train.py": {
+   "from": "cohort_F/code/vanilla_segmentation/train.py",
+   "md5": "142be0a4a857dae54a1e94c2cca23f4c"
+  },
+  "scripts/analyze.py": {
+   "from": "cohort_F/scripts/analyze.py",
+   "md5": "1f267a9e40807c4ae205eb9282a7f689"
+  },
+  "scripts/core.py": {
+   "from": "cohort_F/scripts/core.py",
+   "md5": "f5afc1280c81f06cacd8bb0a093be43c"
+  },
+  "scripts/dataset.py": {
+   "from": "cohort_F/scripts/dataset.py",
+   "md5": "d56b38df5d641c8824d92012359008fe"
+  },
+  "scripts/diagnose.py": {
+   "from": "cohort_F/scripts/diagnose.py",
+   "md5": "b047e4fd3618af9d66ae3067eebea66e"
+  },
+  "scripts/drain.py": {
+   "from": "cohort_F/scripts/drain.py",
+   "md5": "36d6bddadb647a038b04c55c60334b42"
+  },
+  "scripts/eval_linemod.py": {
+   "from": "cohort_F/scripts/eval_linemod.py",
+   "md5": "94f0732a25d08641aa383117862c2c20"
+  },
+  "scripts/evaluate.py": {
+   "from": "cohort_F/scripts/evaluate.py",
+   "md5": "7f0db5e51dfd58241efa7d010c7d7319"
+  },
+  "scripts/experiment_queue.py": {
+   "from": "cohort_F/scripts/experiment_queue.py",
+   "md5": "fb0e2ab1c0b1e8b7e4f10155d760b693"
+  },
+  "scripts/freeze.py": {
+   "from": "cohort_F/scripts/freeze.py",
+   "md5": "3e7028710a8d7c0772b2d5bcbb72fbef"
+  },
+  "scripts/freeze_c2.py": {
+   "from": "cohort_F/scripts/freeze_c2.py",
+   "md5": "a88d7bb57fa6152eecb401b8cd8f9540"
+  },
+  "scripts/h7_analyze.py": {
+   "from": "cohort_F/scripts/h7_analyze.py",
+   "md5": "de48ffc0f799160ced0ddf810ec2f1ba"
+  },
+  "scripts/h8_analyze.py": {
+   "from": "cohort_F/scripts/h8_analyze.py",
+   "md5": "eab9a1082cd6645d97c93816f23c4d29"
+  },
+  "scripts/h9_analyze.py": {
+   "from": "cohort_F/scripts/h9_analyze.py",
+   "md5": "023ec4632e57cde9a86dc7b2a7e9c58e"
+  },
+  "scripts/h9_mech.py": {
+   "from": "cohort_F/scripts/h9_mech.py",
+   "md5": "adf84faaec5adb1a4a2cefcec8f1d4de"
+  },
+  "scripts/head_probe.py": {
+   "from": "cohort_F/scripts/head_probe.py",
+   "md5": "410e0ed0e6ccff1fbaac783a33040377"
+  },
+  "scripts/mech_eval_h8.py": {
+   "from": "cohort_F/scripts/mech_eval_h8.py",
+   "md5": "a5742160484aa9f15655858da58eb1d1"
+  },
+  "scripts/preflight.py": {
+   "from": "cohort_F/scripts/preflight.py",
+   "md5": "23d6c814b8f2346af56947f26fcdbbe9"
+  },
+  "scripts/prepare.py": {
+   "from": "cohort_F/scripts/prepare.py",
+   "md5": "3f48011ceb92cc80575a46ff0fc88932"
+  },
+  "scripts/replay.py": {
+   "from": "cohort_F/scripts/replay.py",
+   "md5": "83717d0668ebcd2075a526c75ee11fd3"
+  },
+  "scripts/run_cont.py": {
+   "from": "cohort_F/scripts/run_cont.py",
+   "md5": "99491c0074b0aa0f9771a8b8d565b4f6"
+  },
+  "scripts/run_eval.py": {
+   "from": "cohort_F/scripts/run_eval.py",
+   "md5": "636eaf2e5097681dea901c27fffa4011"
+  },
+  "scripts/run_train.py": {
+   "from": "cohort_F/scripts/run_train.py",
+   "md5": "87207072c6d0381631fc78badb96e01f"
+  },
+  "scripts/test_fix.py": {
+   "from": "cohort_F/scripts/test_fix.py",
+   "md5": "4c7b7c56af63fa27ea89b715032c3e8e"
+  },
+  "scripts/timing_c3.py": {
+   "from": "cohort_F/scripts/timing_c3.py",
+   "md5": "e04c56433aa1ff05f2efaf4bee66fe2c"
+  },
+  "scripts/train.py": {
+   "from": "cohort_F/scripts/train.py",
+   "md5": "ebf1ad217f773f30125b2583aa50cf28"
+  },
+  "scripts/train_cont.py": {
+   "from": "cohort_F/scripts/train_cont.py",
+   "md5": "a84012c86f0b1581b015597044020035"
+  },
+  "scripts/train_v2.py": {
+   "from": "cohort_F/scripts/train_v2.py",
+   "md5": "d56551529603cb123965d7f026aee05a"
+  },
+  "scripts/validate_c2.py": {
+   "from": "cohort_F/scripts/validate_c2.py",
+   "md5": "7f291470701337dc18ae46ef1a033c5a"
+  },
+  "scripts/variant.py": {
+   "from": "cohort_F/scripts/variant.py",
+   "md5": "c87d2c14a999d87b58ab49dc187dd885"
+  },
+  "scripts/verify_resume.py": {
+   "from": "cohort_F/scripts/verify_resume.py",
+   "md5": "8919699ef7cf9b6de7fb8daf0b399c78"
+  },
+  "split.json": {
+   "from": "cohort_F/split.json",
+   "md5": "48a51c3a1975e5f8c84e6d293d0f3b2c"
+  },
+  "code/datasets/linemod/dataset_config/models_info.yml": {
+   "from": "cohort_F/code/datasets/linemod/dataset_config/models_info.yml",
+   "md5": "f840de69f79d914c4c3dc107058de594"
+  }
+ },
+ "cohort_F_checkpoints_sha256": {
+  "F_off_s1": "19eb4f849292a15af8296de352cfb18d9617e65afb4db0f62ab51b1f77f007c2",
+  "F_off_s2": "f6a19aa1379d645d900ad2ce0d757dc745be5d0e5ce527835029c45fd17b947c",
+  "F_off_s3": "476fb66444cc87e98a14a7502ca9045050824e7908c421de19d3760f3e259845",
+  "F_off_s4": "10cbce95e2425cb2f9183a358284e1dc415d734776b2b4ef72cc76c7c3914c56",
+  "F_off_s5": "621cd84972fd2ee6df33b9768862ff2cb7b170a5b2329638bfa6c6507365cb18",
+  "F_on_s1": "e50d0a0cea2d80b9d2bba6bc8970ff511378043a6f0f59781a470261b2b49189",
+  "F_on_s2": "b5b3b1fb2b8a84df8e3191227414a120b09b0a6579f28bc8fd66dfdf0fde6ea7",
+  "F_on_s3": "a8f9fb7a2c259c2d0d2013747027c19483d3d2ef207aa325306e3664f97de14b",
+  "F_on_s4": "b295890c45417e4e6b91335d6f86850a032099270415e7371205990a43c5691b",
+  "F_on_s5": "132930069e2f2e99a011af73770f6be87409e0fcd4e1b33d1cfca8972a56a6e8"
+ },
+ "official": {
+  "repository": "https://github.com/j96w/DenseFusion",
+  "commit": "f7af2d99a38890183fe1c97d84f6bf1488a175f5"
+ },
+ "environment": {
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.4.6",
+  "pyyaml": "6.0.3",
+  "scipy": "1.17.1",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell (96 GB)"
+ }
+}

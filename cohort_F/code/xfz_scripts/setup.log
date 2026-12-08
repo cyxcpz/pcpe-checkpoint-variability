@@ -1,0 +1,7 @@
+[XFZ-SETUP] Start at 2026年 04月 14日 星期二 15:33:36 CST
+[XFZ] Installing PyTorch 1.8.1+cu102...
+/home/xfz/workspace/dfg_pose/setup_xfz.sh: /home/xfz/miniconda3/envs/densefusion18/bin/pip：/home/dfg/anaconda3/envs/densefusion18/bin/python：解释器错误: 没有那个文件或目录
+/home/xfz/workspace/dfg_pose/setup_xfz.sh: /home/xfz/miniconda3/envs/densefusion18/bin/pip：/home/dfg/anaconda3/envs/densefusion18/bin/python：解释器错误: 没有那个文件或目录
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'torch'
